@@ -14,6 +14,8 @@ const paths = [
 ];
 export const PAGE_DATES = Object.fromEntries(paths.map((p) => [p, { published: D }]));
 
+PAGE_DATES["/privacy/"] = { ...PAGE_DATES["/privacy/"], updated: "2026-12-01" };
+
 export function pageDates(path) {
   const d = PAGE_DATES[path];
   if (!d) throw new Error(`No date for ${path} in src/page-dates.js`);

@@ -5,43 +5,36 @@ import { SITE } from "../site.config.js";
 ---
 <PageLayout
   title="Privacy Policy"
-  description={`How ${SITE.name} handles data: what the site stores, how advertising cookies from Google and its partners work, and how to opt out.`}
+  description={`Where your quiz picks, home-made quizzes and share links go, plus analytics, optional ad cookies and email.`}
   updated={pageDates("/privacy/").updated ?? pageDates("/privacy/").published}
 >
-  <p>This policy explains what information {SITE.name} ({SITE.domain}) collects, how it is used and the choices you have. If you have questions, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  <p>{SITE.name} publishes trivia questions, daily quizzes, map quizzes and a tool for making your own quiz. You do not need an account for any of it. Here is where your information goes on {SITE.domain}.</p>
 
-  <h2>Using the site</h2>
-  <p>You don't need an account to use {SITE.name}. Every quiz runs entirely in your browser. Your clicks and answers are not sent to our servers. If you play today's quiz, that day's answers are saved in your browser's local storage so you can see it when you come back; it never leaves your device. Your light or dark theme choice is saved in your browser only.</p>
+  <h2>Daily quizzes</h2>
+  <p>Your picks in the daily trivia and daily geography quizzes are saved in your browser's local storage, one entry per day, so the page can show them if you return. They are not sent to us. The same storage holds your light or dark theme and your cookie choice. Other quizzes and map games forget your answers when you leave.</p>
 
-  <h2>Information you send us</h2>
-  <p>If you email us or use the contact form, we receive your name, email address and message. We use them only to reply and to fix any problem you report. We do not sell or share them.</p>
-
-  <h2>Server logs</h2>
-  <p>Like most websites, our hosting provider records basic technical data for each request, such as IP address, browser type, the page requested and the time. This is used for security and to keep the site running, and is kept only for a limited time.</p>
-
-  <h2 id="cookies">Advertising and cookies</h2>
-  <p>This site is intended to show ads served by Google AdSense and its advertising partners. <strong>The ad code is not loaded until you click Accept on the cookie message.</strong> If you click Reject, or make no choice, no ad script is requested and no advertising cookies are set by this site. Your choice is saved in your browser (local storage) so you are not asked again. <button type="button" id="reopen-consent" class="underline text-brand cursor-pointer">Change your choice</button> (reload the page to apply a withdrawal of consent).</p>
-  <p>If you accept, ads are shown, and:</p>
+  <h2>Quizzes you create</h2>
   <ul>
-    <li>Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.</li>
-    <li>Google uses the DoubleClick advertising cookie (also called the DART cookie) on sites that use AdSense. It lets Google and its partners serve ads based on your visits to this site and others, and it is also used to measure ads and prevent fraud.</li>
-    <li>You can opt out of personalized advertising by visiting Google's <a href="https://adssettings.google.com" rel="noopener" target="_blank">Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalized advertising at <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a>.</li>
+    <li><strong>Saving:</strong> a quiz you save in the community tool, with the creator name you typed, is stored in your own browser. Deleting it there, or clearing this site's data, removes it.</li>
+    <li><strong>Sharing:</strong> a share link carries the whole quiz after the # sign. Browsers do not send that part to a web server when they request a page, but anyone you give the link to can read the quiz, and scripts running on the page, including ads you have accepted, can see the address. Do not put private details in a quiz.</li>
+    <li><strong>Submitting:</strong> the submit button opens your own email app with the quiz, creator name and link filled in. Nothing reaches us unless you send that email. If you do, we review the quiz and may publish it; ask us if you want your name left off or removed.</li>
   </ul>
-  <p>For more on how Google uses data from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">How Google uses information from sites or apps that use our services</a>. Visitors everywhere, including the European Economic Area, the United Kingdom and Switzerland, are asked for consent before any advertising cookies are used.</p>
 
-  <h2>Your privacy rights</h2>
-  <p><strong>EU, EEA, UK and Switzerland (GDPR):</strong> the legal basis for advertising cookies is your consent, which you can withdraw at any time. You may have the right to access, correct, delete, restrict or object to the processing of your personal data, to receive a copy of it, and to complain to your data protection authority.</p>
-  <p><strong>California and other US states (CCPA/CPRA and similar laws):</strong> you may have the right to know what personal information is collected about you, to request its deletion or correction, and to opt out of the sale or sharing of personal information for targeted advertising. Choosing Reject on the cookie message keeps advertising cookies off.</p>
-  <p>To make a request, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. We will answer within 30 days and will not treat you differently for exercising these rights.</p>
+  <h2>Analytics and hosting</h2>
+  <p>We count page views and load speed with Cloudflare Web Analytics, which runs whatever you choose about ads. Cloudflare says it uses neither cookies nor local storage. Cloudflare hosts the site too and processes IP address, browser type and similar request data to deliver pages and stop abuse.</p>
 
-  <h2>Children</h2>
-  <p>This site is not directed at children under 13, and we do not knowingly collect personal information from them. Its trivia is written for a general adult audience, and anyone under 13 should use it with a parent or teacher.</p>
+  <h2 id="cookies">Ads and your cookie choice</h2>
+  <p>We intend to run Google AdSense ads. Nothing from the ad network is loaded before you press Accept, and if you press Reject or leave the message unanswered this site sets no advertising cookies. <button type="button" id="reopen-consent" class="underline text-brand cursor-pointer">Change your choice</button> (reload afterwards if you are withdrawing consent).</p>
+  <p>Once accepted, Google and other third-party vendors may use cookies, among them the DoubleClick cookie, to show ads informed by your visits here and elsewhere, measure them and fight fraud. To stop personalised ads use <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a>; for many other vendors use <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a>. More detail: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">how Google uses information from sites that use its services</a>.</p>
 
-  <h2>Links to other sites</h2>
-  <p>Pages may link to other websites, such as the data sources we cite. Their privacy practices are their own.</p>
+  <h2>Emails to us</h2>
+  <p>Answer corrections, category requests and quiz submissions sent to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> are used to deal with what you asked. We do not sell addresses or messages.</p>
 
-  <h2>Changes to this policy</h2>
-  <p>When this policy changes, the date at the top of the page changes too.</p>
+  <h2>Rights under privacy laws</h2>
+  <p>People in the EU, EEA, UK and Switzerland may access, correct, erase, restrict, port or object to the use of their personal data, withdraw consent for advertising cookies, and complain to their regulator. People in California and other US states with comparable laws may ask to know, correct or delete personal information and may opt out of its sale or sharing for targeted advertising. Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>; we answer within 30 days, without penalising you for asking.</p>
+
+  <h2>Children, links and changes</h2>
+  <p>The site is not directed at children under 13 and we do not knowingly collect their personal information. Our trivia is written for a general adult audience, so under-13s should play with a parent or teacher. Links to data sources and other websites lead to places with their own privacy practices. When this policy changes, so does its date.</p>
   <script is:inline>
     (function () {
       var b = document.getElementById("reopen-consent");

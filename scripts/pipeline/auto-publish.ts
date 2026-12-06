@@ -18,6 +18,8 @@
  */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+// @ts-ignore plain .mjs shared with tools/content-audit.mjs
+import { gateGuide } from '../lib/content-quality.mjs';
 import { initGemini, fetchAllArticles, upsertArticle } from './lib/shared';
 import { auditArticle, auditIssues } from './lib/audit';
 import { findLowValueSignals, findBridgeFiller, findGenericFaqAnswers } from './lib/value';
@@ -58,6 +60,7 @@ async function main() {
     const html = r.body_md;
     const faqs = [...html.matchAll(/<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => ({ question: plain(m[1]), answer: plain(m[2]) }));
     const reasons: string[] = [];
+    reasons.push(...gateGuide({ slug: r.slug, title: r.title, description: r.description ?? '', body: html }, join(ROOT, 'src', 'content', 'guides')).errors.map((e: string) => `content quality: ${e}`));
     reasons.push(...findLowValueSignals(html, r.tool));
     reasons.push(...findBridgeFiller(html));
     const stock = findStockHeadings(html);

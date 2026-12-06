@@ -21,6 +21,8 @@
  */
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+// @ts-ignore plain .mjs shared with tools/content-audit.mjs
+import { gateGuide } from '../lib/content-quality.mjs';
 import { initGemini, callGemini, slugify, isDuplicateTopic, fetchAllArticles, upsertArticle, SITE_NAME, SITE_NICHE, type ArticleRow } from './lib/shared';
 import { TOPICS } from './topics';
 import { findTopicIssues, type SiteTopic } from './lib/topic-intent';
@@ -129,6 +131,8 @@ function validate(a: { html: string; title: string; description: string }, d: Dr
   if (a.description.length < 70 || a.description.length > 165) issues.push(`metaDescription must be 70-165 characters (is ${a.description.length})`);
   if (/\b20[0-2]\d\b/.test(a.title)) issues.push('title contains a year');
   if (words < MIN_WORDS) issues.push(`too short: ${words} words (need ${MIN_WORDS}+ of substance, not padding)`);
+  // AdSense content-quality gate: thin, keyword-stuffed or near-duplicate guides never leave the generator (same module as tools/content-audit.mjs).
+  issues.push(...gateGuide({ slug: '', title: a.title, description: a.description, body: a.html }, join(ROOT, 'src', 'content', 'guides')).errors.map((e: string) => `content quality: ${e}`));
   // Rule 9: a body that doesn't end on a finished sentence is truncated output.
   const lastText = d.bodyHtml.replace(/<[^>]+>/g, ' ').trim();
   if (!/[.!?:)"”]$/.test(lastText)) issues.push('body does not end on a finished sentence (truncated output)');

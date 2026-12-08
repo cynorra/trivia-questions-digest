@@ -1,6 +1,7 @@
 ---
 // Every map, flag and capitals quiz page (rendered by src/pages/[slug].astro): a static map or question set, the game island, and the
 // page's own hand-written text (src/lib/geo/pages.js).
+import { countryExtra, countryHighlights, formatArea, stateHighlights, stateNeighbours } from "../../lib/geo/neighbours.js";
 import HubLayout from "../../layouts/HubLayout.astro";
 import MapSvg from "./MapSvg.astro";
 import MapQuiz from "./MapQuiz.tsx";
@@ -33,7 +34,7 @@ const TIPS_TITLE = {
 };
 
 const continentFilters = (codes) => codes.map((c) => ({ key: c, label: CONTINENTS[c].name }));
-let map, targets = [], filters = [], choice = null, table = null;
+let map, targets = [], filters = [], choice = null, table = null, highlights = [];
 
 if (g.kind === "us-map" || g.kind === "us-region" || g.kind === "us-colonies") {
   const ask = g.kind === "us-map" ? STATES.map((s) => s.name) : g.kind === "us-region" ? STATES.filter((s) => s.region === g.region).map((s) => s.name) : THIRTEEN_COLONIES;
@@ -41,14 +42,19 @@ if (g.kind === "us-map" || g.kind === "us-region" || g.kind === "us-colonies") {
   targets = map.shapes.filter((s) => s.ask).map((s) => ({ id: s.id, name: s.name, group: s.meta.region }));
   if (g.kind === "us-map") filters = Object.values(REGIONS).map((r) => ({ key: r.slug, label: r.name }));
   const rows = STATES.filter((s) => ask.includes(s.name));
-  table = { head: ["State", "Capital", "Region"], rows: rows.map((s) => [s.name, s.capital, REGIONS[s.region].name]) };
+  table = { head: ["State", "Capital", "Region", "Borders"], rows: rows.map((s) => [s.name, s.capital, REGIONS[s.region].name, stateNeighbours(s.name).join(", ") || "None"]) };
+  highlights = stateHighlights(rows.map((s) => s.name));
 } else if (g.kind === "world-map") {
   const codes = g.continents ?? Object.keys(CONTINENTS);
   const list = COUNTRIES.filter((c) => codes.includes(c.continent));
   map = worldMap(g.view, list.map((c) => c.a2));
   targets = map.shapes.filter((s) => s.ask).map((s) => ({ id: s.id, name: s.name, group: s.meta.continent }));
   if (codes.length > 1) filters = continentFilters(codes);
-  table = { head: ["Country", "Capital", ...(codes.length > 1 ? ["Continent"] : [])], rows: list.map((c) => [c.name, c.capital, ...(codes.length > 1 ? [CONTINENTS[c.continent].name] : [])]) };
+  table = {
+    head: ["Country", "Capital", ...(codes.length > 1 ? ["Continent"] : []), "Area", "Land borders"],
+    rows: list.map((c) => { const x = countryExtra(c.a2); return [c.name, c.capital, ...(codes.length > 1 ? [CONTINENTS[c.continent].name] : []), formatArea(x.area), x.borders.join(", ") || "None"]; }),
+  };
+  if (codes.length === 1) highlights = countryHighlights(list);
 } else if (g.kind === "state-capitals") {
   choice = { mode: "state-capital", label: "50 states", items: STATES.map((s) => ({ id: s.abbr.toLowerCase(), name: s.name, capital: s.capital, group: s.region })), groups: Object.values(REGIONS).map((r) => ({ key: r.slug, label: r.name })) };
   table = { head: ["State", "Capital", "Region"], rows: STATES.map((s) => [s.name, s.capital, REGIONS[s.region].name]) };
@@ -105,6 +111,13 @@ const crumbs = [{ name: "Home", path: "/" }, { name: page.h1, path }];
     <>
       <h2>{g.kind === "capitals" ? "Every country and its capital" : page.section === "us" ? `The ${table.rows.length} ${g.kind === "us-colonies" ? "colonies as modern states" : "states"} in this quiz` : `The ${table.rows.length} countries in this quiz`}</h2>
       <div class="table-wrap"><table><thead><tr>{table.head.map((h) => <th>{h}</th>)}</tr></thead><tbody>{table.rows.map((r) => <tr>{r.map((c) => <td class="!whitespace-normal">{c}</td>)}</tr>)}</tbody></table></div>
+    </>
+  )}
+
+  {highlights.length > 0 && (
+    <>
+      <h2>Patterns that make this map easier</h2>
+      <ul>{highlights.map((h) => <li>{h}</li>)}</ul>
     </>
   )}
 

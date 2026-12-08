@@ -185,52 +185,55 @@ async function main() {
     slugs: new Set(all.filter((r) => r.status === 'published').map((r) => r.slug)),
   };
 
-  const topic = TOPICS.find((t) => findTopicIssues(t).length === 0 && !isDuplicateTopic(t.title, titles) && !all.some((r) => r.slug === slugify(t.title)) && !all.some((r) => (r as any).meta?.keyword === t.keyword));
-  if (!topic) { console.log('No eligible topic left in topics.ts — add topics from the Keyword Planner export.'); return; }
-  console.log(`Topic: ${topic.title}  [${topic.keyword}, ${topic.volume}/mo, ${topic.tool}]`);
+  // Up to 3 topics per run: a topic that keeps failing the gates must not block every following day.
+  const eligible = TOPICS.filter((t) => findTopicIssues(t).length === 0 && !isDuplicateTopic(t.title, titles) && !all.some((r) => r.slug === slugify(t.title)) && !all.some((r) => (r as any).meta?.keyword === t.keyword)).slice(0, 3);
+  if (!eligible.length) { console.log('No eligible topic left in topics.ts — add topics from the Keyword Planner export.'); return; }
+  for (const topic of eligible) {
+    console.log(`Topic: ${topic.title}  [${topic.keyword}, ${topic.volume}/mo, ${topic.tool}]`);
 
-  const plan = await buildKeywordPlan(topic.title);
-  const usedForms = all.map((r) => (r as any).meta?.form as string | undefined);
-  const form = pickEditorialForm(topic.tool, slugify(topic.title), usedForms);
-  console.log(`Form: ${form.id} · data sets: ${topic.data.join(', ')} · autocomplete queries: ${plan.queries.length}${plan.available ? '' : ' (unavailable)'}`);
+    const plan = await buildKeywordPlan(topic.title);
+    const usedForms = all.map((r) => (r as any).meta?.form as string | undefined);
+    const form = pickEditorialForm(topic.tool, slugify(topic.title), usedForms);
+    console.log(`Form: ${form.id} · data sets: ${topic.data.join(', ')} · autocomplete queries: ${plan.queries.length}${plan.available ? '' : ' (unavailable)'}`);
 
-  const layout = layoutFor(slugify(topic.title));
-  console.log(`Layout: quick-answer box ${layout.box ? 'yes' : 'no'}, FAQ block ${layout.faq ? 'yes' : 'no'}`);
-  let feedback = '';
-  let prev = '';
-  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
-    const raw = await callGemini(clients, buildPrompt(topic, plan, formPromptBlock(form), all, layout, feedback, prev), SCHEMA, MAX_OUTPUT_TOKENS, false, SYSTEM, { passes: 3 });
-    if (!raw) { console.warn(`Attempt ${attempt}: no completed response from Gemini.`); continue; }
-    let d: Draft;
-    try { d = JSON.parse(raw); } catch { feedback = '- the response was not valid JSON matching the schema'; console.warn(`Attempt ${attempt}: invalid JSON`); continue; }
-    const a = assemble(d, topic, corpus.slugs, layout);
-    const issues = validate(a, d, topic, plan, corpus);
-    if (issues.length) {
-      console.warn(`Attempt ${attempt}: ${issues.length} quality issue(s):\n${issues.map((i) => `  - ${i}`).join('\n')}`);
-      feedback = issues.map((i) => `- ${i}`).join('\n');
-      prev = d.bodyHtml;
-      continue;
-    }
-    const slug = slugify(a.title);
-    if (DRY) {
-      const out = join(ROOT, '.dry-run');
-      if (!existsSync(out)) (await import('node:fs')).mkdirSync(out);
-      writeFileSync(join(out, `${slug}.md`), a.md);
-      console.log(`PASS (dry run): .dry-run/${slug}.md — nothing written to the site or Firestore.`);
+    const layout = layoutFor(slugify(topic.title));
+    console.log(`Layout: quick-answer box ${layout.box ? 'yes' : 'no'}, FAQ block ${layout.faq ? 'yes' : 'no'}`);
+    let feedback = '';
+    let prev = '';
+    for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+      const raw = await callGemini(clients, buildPrompt(topic, plan, formPromptBlock(form), all, layout, feedback, prev), SCHEMA, MAX_OUTPUT_TOKENS, false, SYSTEM, { passes: 3 });
+      if (!raw) { console.warn(`Attempt ${attempt}: no completed response from Gemini.`); continue; }
+      let d: Draft;
+      try { d = JSON.parse(raw); } catch { feedback = '- the response was not valid JSON matching the schema'; console.warn(`Attempt ${attempt}: invalid JSON`); continue; }
+      const a = assemble(d, topic, corpus.slugs, layout);
+      const issues = validate(a, d, topic, plan, corpus);
+      if (issues.length) {
+        console.warn(`Attempt ${attempt}: ${issues.length} quality issue(s):\n${issues.map((i) => `  - ${i}`).join('\n')}`);
+        feedback = issues.map((i) => `- ${i}`).join('\n');
+        prev = d.bodyHtml;
+        continue;
+      }
+      const slug = slugify(a.title);
+      if (DRY) {
+        const out = join(ROOT, '.dry-run');
+        if (!existsSync(out)) (await import('node:fs')).mkdirSync(out);
+        writeFileSync(join(out, `${slug}.md`), a.md);
+        console.log(`PASS (dry run): .dry-run/${slug}.md — nothing written to the site or Firestore.`);
+        return;
+      }
+      // Rule 1: write, read back, push the bytes that were read back.
+      const file = join(GUIDES, `${slug}.md`);
+      writeFileSync(file, a.md);
+      const written = readFileSync(file, 'utf8');
+      if (written !== a.md) throw new Error('written file differs from validated text');
+      const body = written.split(/^---\n[\s\S]*?\n---\n\n/m)[1];
+      await upsertArticle({ slug, title: a.title, description: a.description, body_md: body, tool: topic.tool, status: 'draft', published_at: null, meta: { form: form.id, keyword: topic.keyword, publishOn: PUBLISH_DATE, data: topic.data } } as any);
+      console.log(`DRAFT written: src/content/guides/${slug}.md and Firestore (status draft). auto-publish.ts decides if it goes live.`);
       return;
     }
-    // Rule 1: write, read back, push the bytes that were read back.
-    const file = join(GUIDES, `${slug}.md`);
-    writeFileSync(file, a.md);
-    const written = readFileSync(file, 'utf8');
-    if (written !== a.md) throw new Error('written file differs from validated text');
-    const body = written.split(/^---\n[\s\S]*?\n---\n\n/m)[1];
-    await upsertArticle({ slug, title: a.title, description: a.description, body_md: body, tool: topic.tool, status: 'draft', published_at: null, meta: { form: form.id, keyword: topic.keyword, publishOn: PUBLISH_DATE, data: topic.data } } as any);
-    console.log(`DRAFT written: src/content/guides/${slug}.md and Firestore (status draft). auto-publish.ts decides if it goes live.`);
-    return;
   }
   // Rule 4: fail loudly.
-  console.error(`FAILED: no draft passed the quality gates after ${MAX_ATTEMPTS} attempts.`);
+  console.error(`FAILED: no draft passed the quality gates (${eligible.length} topics, ${MAX_ATTEMPTS} attempts each).`);
   process.exit(1);
 }
 

@@ -2,7 +2,7 @@
 title: "15 Popular 'Facts' That Are Wrong (and What's Actually True)"
 description: "Fifteen weird facts and random facts people repeat that turn out to be false, from the Great Wall seen from space to goldfish memory, with what's really true."
 published: 2026-11-02
-updated: "2026-11-18"
+updated: 2026-12-09
 tool: knowledge
 ---
 
@@ -53,3 +53,7 @@ Read each statement and give teams ten seconds to mark T or F. Then read the rul
 ## Why the false ones spread
 
 They are simple, surprising and easy to repeat, and they get copied from list to list without anyone checking the source. Before any "fact" goes into a quiz, check it against a primary source, not another trivia list.
+
+## If someone at the table disagrees
+
+Myths are the questions most likely to be challenged, because the person objecting has usually heard the false version many times. Have the explanation ready, not only the verdict, and say where it comes from. If you cannot point to a reliable source on the spot, drop the question from the score and look it up at the break. That costs one point and keeps the room's trust in the rest of your answers.

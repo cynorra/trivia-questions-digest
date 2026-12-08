@@ -3,7 +3,7 @@ title: "US Regions: Which States Are in Each Census Region and Division"
 description: "The four US Census regions and nine divisions, with every state listed, why Delaware counts as the South, and how to use the regions to learn the map."
 published: 2026-11-12
 tool: us
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 Delaware and Maryland are in the South. Oklahoma is in the South too, and Pennsylvania is in the Northeast. Those are the answers that surprise people, and they come from the US Census Bureau's regions, which appear in government statistics, textbooks and most US geography quizzes, including ours. "Which states are in the Midwest?" sounds like a simple question, but people answer it differently, and the Census gives one official answer.
@@ -56,6 +56,24 @@ Regions are the best way to learn the 50 states, because each one is small enoug
 - [Western states quiz](/western-states-quiz/): 13 states, including Alaska and Hawaii
 
 When you can finish all four, try the [full US states map quiz](/us-states-map-quiz/). For a day-by-day plan, see [how to memorize the 50 states](/guides/how-to-memorize-the-50-states/).
+
+## Memory hooks for the nine divisions
+
+Learning nine small groups is easier than learning four large ones.
+
+- **New England (6):** everything east of New York. Maine, New Hampshire and Vermont across the top; Massachusetts, Rhode Island and Connecticut below.
+- **Middle Atlantic (3):** New York, New Jersey and Pennsylvania, the three large neighbors between New England and the South.
+- **East North Central (5):** the states around the Great Lakes, from Ohio west to Wisconsin and Illinois.
+- **West North Central (7):** two columns of plains and river states from Minnesota and North Dakota down to Missouri and Kansas.
+- **South Atlantic (8 plus DC):** the coast from Delaware to Florida, with West Virginia as the one that has no coastline.
+- **East South Central (4):** a block between the Appalachians and the Mississippi River: Kentucky, Tennessee, Mississippi and Alabama.
+- **West South Central (4):** the block west of the Mississippi: Arkansas, Louisiana, Oklahoma and Texas.
+- **Mountain (8):** the Rocky Mountain states, including the Four Corners.
+- **Pacific (5):** every state with a Pacific coast, which brings in Alaska and Hawaii.
+
+## Quick check
+
+Which region has the most states? The South, with 16. Which has the fewest? The Northeast, with 9. Which division is Missouri in? West North Central, so it counts as the Midwest even though many people think of it as a border state. Where is West Virginia? South. Is Arizona in the South? No: the Census puts it in the West, in the Mountain division, although it is often called part of the Southwest.
 
 For related coverage, see our guide on [States That Border Canada and Mexico: The Full Lists](/guides/states-that-border-canada-and-mexico/).
 

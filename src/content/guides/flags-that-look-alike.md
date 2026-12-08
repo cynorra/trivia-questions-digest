@@ -2,7 +2,7 @@
 title: "Flags That Look Alike and How to Tell Them Apart"
 description: "The world flags that look almost the same, from Chad and Romania to Indonesia and Monaco, and the one detail that separates each pair in a flag quiz."
 published: 2026-11-07
-updated: "2026-11-18"
+updated: 2026-12-09
 tool: flags-capitals
 ---
 
@@ -55,3 +55,11 @@ Nepal's flag is the only national flag that isn't a rectangle. It's two stacked 
 1. Play the [flag quiz](/flag-quiz/) with a single continent selected. Wrong choices come from the same continent, so the look-alikes appear together.
 2. When you miss a flag, find its twin in the "Every flag in the quiz" list on the same page and say the difference out loud.
 3. Do a round of the [daily geography quiz](/daily-geography-quiz/), which includes three flags every day.
+
+## Two more pairs worth knowing
+
+**Mali, Guinea and Senegal.** All use green, yellow and red vertical stripes in some arrangement. Mali runs green, yellow, red from the pole. Guinea is the mirror image: red, yellow, green. Senegal has Mali's order with a green star in the middle.
+
+**Slovakia and Slovenia.** The names are close and so are the flags. Slovakia's shield shows a double cross on three blue hills. Slovenia's shows a three-peaked mountain with stars above it, and sits higher, overlapping the white and blue stripes.
+
+**Honduras, El Salvador and Nicaragua** share a blue, white, blue pattern from their common history in the Federal Republic of Central America. Honduras has five blue stars in the middle. El Salvador and Nicaragua both place an emblem with a triangle in the center, but El Salvador's emblem is framed by a green wreath, which Nicaragua's does not have.

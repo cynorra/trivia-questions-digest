@@ -3,7 +3,7 @@ title: "The 7 Continents and 5 Oceans: Sizes, Order and Where They Are"
 description: "The seven continents and five oceans ranked by size, how to remember them, where continents meet, and why some countries count six continents."
 published: 2026-11-16
 tool: world
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 Is Europe really a separate continent from Asia? Geologically they are one landmass; they are counted separately mainly for historical and cultural reasons, with the Ural Mountains as the traditional dividing line. That one question shows what makes continents tricky: the lines are conventions, so the quickest way to learn the map is to learn where the lines are drawn first, then the sizes, then the oceans that surround them. Once they're placed, every country quiz becomes easier, because you always know which part of the map to look at.
@@ -49,6 +49,15 @@ On the map, picture the Pacific as the ocean you cross from the Americas to Asia
 ## Practice next
 
 Move to countries one continent at a time: the [Africa](/africa-map-quiz/), [Asia](/asia-map-quiz/), [Europe](/europe-map-quiz/), [Americas](/americas-map-quiz/) and [Oceania](/oceania-map-quiz/) map quizzes, then the full [world map quiz](/world-map-quiz/). The world map uses the Equal Earth projection, so each continent appears at its true relative size.
+
+## Questions that catch people out
+
+- **Which continent has no desert?** Europe is the usual answer, since it has no large true desert. Antarctica, by contrast, is the largest desert on Earth, because deserts are defined by how little precipitation they get, not by heat.
+- **Which is the only continent crossed by both the equator and the prime meridian?** Africa.
+- **Which continent lies in all four hemispheres?** Africa again, for the same reason as above.
+- **Is Greenland a continent?** No. It is the largest island, and part of North America geographically, though politically it belongs to the Kingdom of Denmark.
+
+A last check before a quiz: say the seven continents from largest to smallest, then the five oceans the same way (Pacific, Atlantic, Indian, Southern, Arctic).
 
 For related coverage, see our guide on [Asian Countries on the Map, Region by Region](/guides/asian-countries-by-region/).
 

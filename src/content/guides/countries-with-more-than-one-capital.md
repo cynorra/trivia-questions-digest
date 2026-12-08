@@ -3,7 +3,7 @@ title: "Countries With More Than One Capital, and Why"
 description: "South Africa has three capitals and Bolivia two. See which countries split their capital, which moved it, and how our capitals quiz handles them."
 published: 2026-11-17
 tool: flags-capitals
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 "What is the capital of…?" usually has one answer. For a handful of countries it doesn't, because the constitution names one city while the government sits in another, or because the job is deliberately shared. The reasons are interesting history, and they fall into three groups, so this guide is organized by reason rather than alphabetically. It ends with the countries that moved their capital and how our quiz handles the awkward cases.
@@ -52,6 +52,12 @@ Indonesia has also been building a new capital, Nusantara, on the island of Born
 ## How our capitals quiz handles these
 
 The [world capitals quiz](/world-capitals-quiz/) follows one rule: if a single answer would be misleading, the country isn't asked. That excludes Bolivia, South Africa, Sri Lanka, Eswatini, Nauru, Israel and Palestine. For countries with a clear official capital but a well-known second city, such as the Netherlands or Côte d'Ivoire, the quiz asks for the official capital and shows a note with the answer. The full list of notes is on [how we make our maps](/how-we-make-our-maps/).
+
+## How to answer when a quiz asks anyway
+
+Some quizzes ask for "the capital" of these countries regardless. Give the city your quizmaster is most likely to have on the sheet: Pretoria for South Africa, Sucre for Bolivia (adding La Paz if you may write a note), Amsterdam for the Netherlands and Yamoussoukro for Côte d'Ivoire. If you are the one writing the question, name the role you mean. "Where does the Dutch government sit?" and "What is the constitutional capital of Bolivia?" each have a single answer, while the shorter version of either question invites an argument.
+
+The same care applies to older questions in a question bank. A capital that moved after the question was written will make a correct player look wrong, so check anything involving the countries in the list above before reading it out.
 
 ## Sources
 

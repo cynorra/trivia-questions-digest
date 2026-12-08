@@ -2,7 +2,7 @@
 title: "World War II Timeline: Key Dates and Facts for Trivia"
 description: "A clear World War II timeline from the invasion of Poland in 1939 to Japan's surrender in 1945, with the dates, battles and leaders that come up in trivia."
 published: 2026-11-02
-updated: "2026-11-18"
+updated: 2026-12-09
 tool: knowledge
 ---
 
@@ -67,3 +67,7 @@ Behind the front lines, the Enigma code was broken at Bletchley Park, England.
 - **VE Day vs. VJ Day.** VE Day is May 8, 1945. VJ Day is celebrated on August 15 in Britain and many other countries, and on September 2 in the United States, the day of the formal signing.
 - **When the war started for the US.** The war began in 1939, but the United States entered only in December 1941.
 - **D-Day.** "D-Day" is a military term for the start of any operation; in trivia it almost always means June 6, 1944.
+
+## Putting the years in a sentence
+
+If you remember only one line per year, use these: 1939, Poland is invaded; 1940, France falls and Britain holds in the air; 1941, the Soviet Union and the United States are drawn in; 1942, the tide begins to turn at Midway, El Alamein and Stalingrad; 1943, Italy is invaded; 1944, Normandy; 1945, Germany and then Japan surrender.

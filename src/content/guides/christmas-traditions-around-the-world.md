@@ -3,7 +3,7 @@ title: "Christmas Traditions Around the World: Facts for Trivia"
 description: "How Christmas is celebrated around the world, from Germany's Advent markets and Mexico's posadas to Japan's Christmas dinner and Norway's gift to London."
 published: 2026-11-02
 tool: holidays
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 Christmas does not happen on one day in most of the world. It is a run of dates, from early December to the sixth of January, and each country treats a different one as the main event. Here is the season in calendar order, with the custom that belongs to each date. For ready-made questions, see our [Christmas trivia](/trivia/christmas-trivia/).
@@ -64,5 +64,15 @@ Many Italian families treat Epiphany as the real gift day, when La Befana, a kin
 </table></div>
 
 A translation round makes a good change of format in a [Christmas trivia night](/guides/christmas-trivia-night/): read the greeting aloud and ask which language it is.
+
+## Why the dates differ
+
+Much of the variety comes from two things: which saint or feast a region attached gifts to, and which calendar a church follows. Gift-giving can fall on St. Nicholas's eve, on Christmas Eve, on Christmas morning or at Epiphany, each with its own gift bringer.
+
+The calendar matters too. Several Orthodox churches, including the Russian and Serbian churches, still use the older Julian calendar for church feasts, so their Christmas falls on **January 7** of the calendar most of us use. The Greek Orthodox Church, by contrast, celebrates on December 25. Ethiopia also marks Christmas, called Genna, on January 7.
+
+In Spain and much of Latin America, the Three Kings bring presents on the night before January 6, and many towns hold a parade on the evening of the 5th. Spain is also known for its enormous Christmas lottery drawing on December 22. In Iceland, thirteen Yule Lads visit one by one over the thirteen nights before Christmas, leaving small gifts in shoes on the windowsill.
+
+For a quiz, the safest questions name the country and the date together, such as "Which country's children receive gifts from La Befana?", because "When is Christmas gift day?" has no single answer.
 
 For related coverage, see our guide on [The Real History of Thanksgiving: What Happened in 1621](/guides/history-of-thanksgiving/).

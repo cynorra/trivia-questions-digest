@@ -3,7 +3,7 @@ title: "Flag Colors and Symbols: What They Mean and Why They Repeat"
 description: "Why so many flags share colors and symbols: stripes, crosses, stars, crescents and the pan-African, pan-Arab and pan-Slavic color families."
 published: 2026-11-15
 tool: flags-capitals
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 Name the family before you name the country. There are 195 countries in our [flag quiz](/flag-quiz/), but nowhere near 195 different designs: most flags are built from a handful of patterns, and countries often borrow colors on purpose to show a shared identity. Knowing the families turns memorizing flags into recognizing variations.
@@ -47,6 +47,26 @@ Red, white and blue are everywhere because many flags were influenced by the Dut
 - **Mozambique:** one of the few flags with a modern weapon, an AK-47 rifle.
 - **Cyprus:** one of very few flags that shows the country's own outline.
 - **Paraguay:** different designs on the front and back.
+
+## Emblems that name the country for you
+
+When a flag carries a picture, the picture is often the quickest route to the answer, because it usually refers to something specific to that place.
+
+- **Canada:** a single red maple leaf between two red bands, adopted in 1965.
+- **Lebanon:** a cedar tree, the Lebanon cedar.
+- **Mexico:** an eagle on a cactus eating a snake, from the legend of the founding of Tenochtitlan.
+- **Bhutan:** a white dragon, the Thunder Dragon that gives the country its own name for itself.
+- **Cambodia:** the temple of Angkor Wat.
+- **Kenya:** a Maasai shield and two crossed spears.
+- **Sri Lanka:** a lion holding a sword.
+- **Albania:** a black double-headed eagle on red.
+- **Angola:** half a gear wheel, a machete and a star, for industry and agriculture.
+
+Stars deserve a second look too. The United States has 50, one for each state. Brazil shows a starry sky, with one star for each state and the Federal District. China has one large star with four small ones beside it.
+
+## A practice round to try
+
+Name the family first, then the country: a green, yellow and red flag with a black star in the middle (pan-African, Ghana); a cross offset toward the pole, yellow on blue (Nordic, Sweden); yellow, blue and red stripes with an arc of white stars (Gran Colombia, Venezuela); red, white, green and black with a red band by the pole (pan-Arab, United Arab Emirates). If you can say the family before the name, a wrong guess still leaves you in the right part of the world.
 
 For related coverage, see our guide on [Countries With More Than One Capital, and Why](/guides/countries-with-more-than-one-capital/).
 

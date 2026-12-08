@@ -2,7 +2,7 @@
 title: "Trivia Night Rules, Scoring and Tiebreakers That Keep It Fair"
 description: "Simple trivia rules to read out before you start: phones, spelling, close answers, double points, jokers, disputes, and tiebreaker questions that settle a draw."
 published: 2026-11-02
-updated: "2026-11-18"
+updated: 2026-12-09
 tool: trivia-night
 ---
 
@@ -64,3 +64,7 @@ Always prepare a second tiebreaker in case two teams are equally close. If they'
 Balance teams so experts are spread out. Mix rounds, with something for history fans, something for film fans and something for families; see [trivia round ideas](/guides/trivia-round-ideas/). Give a small prize for the most improved team between the halves.
 
 Our main guide to [hosting a trivia night](/guides/how-to-host-a-trivia-night/) covers timing, rounds and prizes.
+
+## Marking without delays
+
+Slow marking drains a room faster than a hard round. Ask teams to swap sheets only if the group is friendly; otherwise have one helper collect and mark while the next round is being read. Mark one round behind, post totals at the break and again before the last round, and keep the sheets until the night is over so a disputed score can be checked.

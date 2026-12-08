@@ -3,7 +3,7 @@ title: "South and Central America Map Guide: Every Country, in Order"
 description: "Learn the 12 South American and 7 Central American countries and the Caribbean nations, in the order that makes them easiest to remember."
 published: "2026-11-18"
 tool: world
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 The Americas look simple from far away and get complicated up close. South America's countries are big and distinct, Central America's are a narrow chain of seven, and the Caribbean is a scatter of islands, several of them too small to see on a world map. The easiest way through is to walk it: start at the Mexican border, go down the isthmus, cross into South America, run down the Pacific side and back up the Atlantic side, and finish in the islands.
@@ -49,6 +49,10 @@ Dominica is a small island nation in the Lesser Antilles; the Dominican Republic
 ## Practice
 
 The [North and South America map quiz](/americas-map-quiz/) has filters for North America (including Central America and the Caribbean) and South America, so you can learn each part separately. The small Caribbean islands are shown with dots; on a phone, turn on Zoom. Then add the [world capitals quiz](/world-capitals-quiz/) with the South America or North America filter.
+
+## Questions to test the walk
+
+Which Central American country has no Pacific coast? Belize. Which South American country has coasts on both the Pacific and the Caribbean? Colombia. Which two countries on the continent do not touch Brazil? Chile and Ecuador. Which country shares Hispaniola with the Dominican Republic? Haiti. If any of these made you hesitate, walk that stretch of the route again before playing the full map.
 
 ## Sources
 

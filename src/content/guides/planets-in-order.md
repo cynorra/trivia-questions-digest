@@ -2,7 +2,7 @@
 title: "The Planets in Order: Sizes, Moons and Facts for Space Trivia"
 description: "The eight planets in order from the Sun, with size, distance, year length and known moons, a memory sentence, and the space trivia facts people get wrong."
 published: 2026-11-02
-updated: "2026-11-18"
+updated: 2026-12-09
 tool: knowledge
 ---
 
@@ -53,3 +53,9 @@ The most widely taught one is **"My Very Educated Mother Just Served Us Nachos."
 ## Why there are eight, not nine
 
 In 2006 the International Astronomical Union gave "planet" its first formal definition: a body that orbits the Sun, is round under its own gravity, and has cleared its orbit of other objects. Pluto meets the first two, but it shares its orbit with many other icy bodies in the Kuiper Belt, so it became a dwarf planet, alongside Ceres and Eris. It is not even the farthest object in the solar system; many dwarf planets and comets orbit farther out.
+
+## Questions worth having ready
+
+Quiz writers tend to ask about the exceptions rather than the order itself. Which planet has the longest day? Venus, which takes about 243 Earth days to turn once. Which has the shortest? Jupiter, at a little under 10 hours. Which planet is nearest in size to Earth? Venus. Which was discovered with the help of mathematics before it was seen? Neptune, found in 1846 close to where calculations said it should be. Which was the first planet discovered with a telescope? Uranus, by William Herschel in 1781.
+
+Two traps are worth a warning. "Which planet is closest to Earth?" has a subtle answer: Venus comes closest of any planet, but averaged over time Mercury is nearer to us. And "How many moons does a planet have?" changes as new ones are confirmed, so a fair quizmaster states the date of the figure or avoids the question.

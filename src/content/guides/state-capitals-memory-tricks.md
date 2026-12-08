@@ -2,7 +2,7 @@
 title: "US State Capitals: Memory Tricks for All 50, Region by Region"
 description: "How to learn all 50 US state capitals: the easy ones first, the traps second, and memory hooks for each region, with a short practice plan."
 published: 2026-11-11
-updated: "2026-11-18"
+updated: 2026-12-09
 tool: us
 ---
 
@@ -77,3 +77,16 @@ In the [state capitals quiz](/state-capitals-quiz/), choose a region from the me
 - Day 5: all 50, then only the ones you missed.
 
 Say each pair out loud as one phrase, such as "Montpelier, Vermont." Hearing the state and capital together builds the link faster than reading a list.
+
+## Hooks for the ones that never stick
+
+Some capitals have no famous person or sound to lean on, so make a picture instead.
+
+- **Augusta, Maine:** the golf tournament is played in Augusta, Georgia, which is exactly why the Maine one is forgotten. Remember it as "the other Augusta."
+- **Annapolis, Maryland:** home of the United States Naval Academy.
+- **Trenton, New Jersey:** where Washington's army won a battle after crossing the Delaware River in December 1776.
+- **Harrisburg, Pennsylvania:** between the two big cities, on the Susquehanna River.
+- **Helena, Montana,** and **Cheyenne, Wyoming:** neighbors on the map and often swapped; Cheyenne sits near the southern border, close to Colorado.
+- **Topeka, Kansas,** and **Lincoln, Nebraska:** stacked like the states, Lincoln above Topeka.
+
+When you review, spend your time only on the misses. Reading all fifty again feels productive, but most of that time goes to pairs you already know. Write each missed pair on a card, shuffle, and retire a card only after you get it right on two different days.

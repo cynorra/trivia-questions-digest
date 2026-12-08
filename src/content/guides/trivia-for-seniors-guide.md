@@ -3,7 +3,7 @@ title: "How to Run a Trivia Game for Seniors That Everyone Enjoys"
 description: "How to run trivia for seniors at a community center, church or family gathering: picking questions, pacing, teams, large print, and turning answers into stories."
 published: 2026-11-02
 tool: trivia-night
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 The best trivia sessions for older adults are about 40 minutes long and are more conversation than competition. The questions are only the prompt; the stories that follow are the point. This is how activity coordinators, librarians and families can run one that keeps the whole room involved, starting with a plan you can use as it stands.
@@ -55,6 +55,12 @@ These conversations are often the highlight of the session. Don't rush them.
 Keep scoring light. Many groups don't keep score at all; others give a small prize to every team. If you do keep score, post it on a whiteboard and celebrate every team at the end, not just the winner.
 
 For a bigger evening with family members of all ages, see [how to host a trivia night](/guides/how-to-host-a-trivia-night/).
+
+## When memory or hearing is a concern
+
+Some groups include people living with memory loss or hearing difficulties, and small changes help everyone without singling anyone out. Use questions where the answer is a familiar word or name, and offer two choices instead of four. Give the first half of a well-known saying or song title and let the room finish it. Show a picture of the thing you are asking about. Allow silence: a slow answer is still an answer.
+
+Sit people with hearing difficulties close to the reader, with their better ear toward you, and keep background music off while questions are read. Avoid questions that depend on recent events or on someone's own life details, which can feel like a test. If a participant gives a wrong answer with a good story attached, enjoy the story first and mention the answer lightly afterwards. If someone seems tired or upset, change to a music clip or wrap up early; a short session that ends happily brings people back next week.
 
 For related coverage, see our guide on [How to Write Good Trivia Questions (With Examples)](/guides/how-to-write-trivia-questions/).
 

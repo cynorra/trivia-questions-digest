@@ -3,7 +3,7 @@ title: "World Capitals That Trip Everyone Up"
 description: "The world capitals people get wrong most, from Canberra and Ottawa to Abuja and Naypyidaw, grouped by the trap behind each mistake."
 published: 2026-11-17
 tool: flags-capitals
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 Say the capital out loud before you read the answer. A world capitals quiz has about 190 answers, but the misses aren't random: the same few dozen capitals cause most of the wrong answers. This page is a four-round drill, each round built around one reason people slip, and the answer sits right beside each prompt. Cover the right-hand side with your hand if you want it to count.
@@ -62,6 +62,20 @@ When you're stuck, remember the capitals that share the country's name: **Mexico
 Play the [world capitals quiz](/world-capitals-quiz/) one continent at a time. The wrong choices come from the same continent, so you can't get by on geography alone, and the table further down that page lists the capitals you missed, with notes on countries with special arrangements. Add the [daily geography quiz](/daily-geography-quiz/), which asks three world capitals every day.
 
 For the countries where "the capital" has more than one answer, see [countries with more than one capital](/guides/countries-with-more-than-one-capital/).
+
+## Why these slip, and a fix for each reason
+
+Each round has its own cure, so work out which kind of mistake you make before drilling.
+
+**If you pick the biggest city,** learn the capital as a correction: "not Sydney, Canberra." Several of these capitals exist precisely because of a rivalry between larger cities. Canberra was built as a compromise between Sydney and Melbourne, and Ottawa was chosen partly because it sat between English-speaking and French-speaking Canada. Brasília was built from scratch and opened in 1960 to move government toward the interior.
+
+**If you give the old capital,** attach a year to the change. A date turns two competing names into a before and an after.
+
+**If you swap similar names,** learn the pair together and give each one a hook. Bratislava sits on the Danube very close to Vienna, while Ljubljana is further south, not far from Italy.
+
+**If you simply blank,** break the word into sounds: Ant-a-nan-a-ri-vo, Oua-ga-dou-gou. Spelling it aloud once is worth more than looking at it five times.
+
+A last habit that helps: when you miss one, write down the country, not just the capital, and quiz yourself from the country side the next day. Quizzes ask in that direction, and recognizing a city name when you see it is much easier than producing it.
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: "Hard Geography Questions Most People Get Wrong (With Answers)"
 description: "Twenty hard geography questions with answers and the reason most people miss each one: capitals, borders, rivers, time zones and records that surprise."
 published: 2026-11-08
-updated: "2026-11-18"
+updated: 2026-12-09
 tool: world
 ---
 
@@ -85,3 +85,7 @@ The Arctic Ocean.
 ## Fixing the habit
 
 The [world map quiz](/world-map-quiz/) uses the Equal Earth projection, which keeps countries' relative sizes accurate, so practicing on it slowly corrects the Mercator habit. These questions also work well in a quiz night: read the question, give teams a minute, then share the one-line explanation. The "why" is often what people remember.
+
+## How to score yourself
+
+Count your first answers only. Fewer than eight means your mental map relies on the wall map you grew up with, so spend time with a globe. Eight to fourteen is solid; look at which group cost you most and review that one. Fifteen or more means you are ready to be the one writing the questions.

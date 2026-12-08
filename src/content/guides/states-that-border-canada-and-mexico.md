@@ -3,7 +3,7 @@ title: "States That Border Canada and Mexico: The Full Lists"
 description: "The 13 US states that border Canada and the 4 that border Mexico, with how the borders run, the water boundaries people forget, and map tips."
 published: 2026-11-13
 tool: us
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 Thirteen states touch Canada and four touch Mexico, and no state touches both. Those two borders are among the quickest things to learn on the US map, and they help you place the states around them. The easiest way to learn them is to walk each line from west to east, so that is how this guide runs.
@@ -36,6 +36,18 @@ Only four states, and the order is easy.
 ## Practice on the map
 
 The border states make good anchors when you learn the map. In the [US states map quiz](/us-states-map-quiz/), try placing the 13 Canadian border states first, then the 4 Mexican border states, then fill in everything between. The [Western states quiz](/western-states-quiz/) and [Midwest states quiz](/midwest-states-quiz/) cover most of the northern border in smaller rounds.
+
+## Questions this topic produces in quizzes
+
+- **Which state has the longest border with Canada?** Alaska, by a wide margin. It is a good trap question, because people think of the long straight northern edge of the lower 48.
+- **Which of the lower 48 reaches farthest north?** Minnesota, thanks to the Northwest Angle. Many people answer Maine.
+- **Which states border Canada only through water?** Ohio and Pennsylvania have no land crossing: their share of the boundary lies in Lake Erie. Michigan's connections to Ontario are bridges, tunnels and ferries across rivers and lakes.
+- **Which Canadian provinces touch the United States?** British Columbia, Alberta, Saskatchewan, Manitoba, Ontario, Quebec and New Brunswick, plus the territory of Yukon next to Alaska.
+- **Which Mexican states touch the United States?** Six: Baja California, Sonora, Chihuahua, Coahuila, Nuevo León and Tamaulipas.
+
+## A trick for the counts
+
+Say "13 north, 4 south" until it is automatic, then check yourself with letters. The Mexican four, from west to east, are California, Arizona, New Mexico and Texas, which spells CANT: you cannot touch both borders, and indeed no state does. For the north, group them as Alaska on its own, five in the west and plains (Washington, Idaho, Montana, North Dakota, Minnesota), four around the lakes (Michigan, Ohio, Pennsylvania, New York) and three in New England (Vermont, New Hampshire, Maine). One, five, four and three make thirteen.
 
 For related coverage, see our guide on [US State Capitals: Memory Tricks for All 50, Region by Region](/guides/state-capitals-memory-tricks/).
 

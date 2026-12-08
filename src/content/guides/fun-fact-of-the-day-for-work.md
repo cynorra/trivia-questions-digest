@@ -3,7 +3,7 @@ title: "Fun Fact of the Day for Work: How to Run It (With 12 Starters)"
 description: "How to start a fun fact of the day at work, in meetings or in a team chat, plus 12 work-safe facts with sources and tips to keep the habit going."
 published: 2026-11-05
 tool: trivia-night
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 One short, true, work-safe fact, shared at the same time every day: that is the whole ritual, and it takes under a minute. It gives quiet colleagues an easy way to speak and starts the conversations that make remote and hybrid teams feel like teams. Our [fun facts page](/fun-facts/) shows a new sourced fact of the day, changing at midnight UTC, that you can borrow. The habit usually dies in the second week, so this guide is laid out as your first month, with the fix for each point where it tends to stall.
@@ -58,6 +58,14 @@ Each person takes a week. It spreads the work and adds variety, and it gives qui
 - **Daily quiz:** play [today's trivia quiz](/daily-trivia/) together and compare scores.
 
 And allow a skip day. If a meeting is serious, skip it. Forced fun isn't fun.
+
+## When the habit stalls
+
+Three problems account for most drop-offs. **Nobody replies.** Ask a question instead of stating a fact, or invite one named person to guess first. **The presenter forgets.** Put the rotation in the shared calendar with a reminder, and keep five spare facts in the team document so anyone can step in within a minute. **The facts start to feel the same.** Give each week a loose theme, such as oceans, inventions, food or words, which also makes research quicker.
+
+If a colleague corrects a fact, thank them and post the correction the next day. A team that sees mistakes fixed openly trusts the next fact more, and the correction often starts a better conversation than the original did.
+
+For distributed teams in several time zones, post in writing at one fixed time and leave the guess open for the whole day, revealing the answer with the next day's post. Nobody has to be online at a particular minute to take part.
 
 For related coverage, see our guide on [Fun Facts About Yourself: 50 Examples for Icebreakers](/guides/fun-facts-about-yourself/).
 

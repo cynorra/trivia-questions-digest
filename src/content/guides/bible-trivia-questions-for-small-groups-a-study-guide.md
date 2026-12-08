@@ -3,7 +3,7 @@ title: "Bible Trivia for Small Groups: A 45-Minute Session Plan"
 description: "A 45-minute small-group session with 15 Bible trivia questions and answers with references, plus tips for settling translation disputes."
 published: "2026-11-18"
 tool: trivia-night
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 **A Bible trivia session works best as a warm-up: fifteen questions in three short rounds, each answer with its reference, so the group can open their Bibles and check.** This plan fits a 45-minute slot with five minutes of introduction and fifteen minutes of discussion at the end.
@@ -76,6 +76,10 @@ Bible trivia produces disputes that other trivia doesn't, because translations d
 For the last fifteen minutes, choose one answer from each round and ask an open question. For Daniel: what would you have done in the king's position? For Zacchaeus: why did Jesus choose his house? For Esther: what does it mean that the story never names God? Quiet members often speak up once a question is not about a score.
 
 More question sets are on the [Bible trivia](/trivia/bible-trivia/) page, and [the books of the Bible in order](/guides/books-of-the-bible-in-order/) works as a handout. For running the evening, see [how to host a trivia night](/guides/how-to-host-a-trivia-night/).
+
+## Adapting it for different groups
+
+For a new or mixed group, offer three choices per question and let teams use their Bibles' contents page. For a group that studies together regularly, drop the choices and ask for the reference as well as the answer. With children, shorten each round to three questions and act out one of the stories between rounds. Keep one spare question per round in case two teams finish level.
 
 ## Sources
 

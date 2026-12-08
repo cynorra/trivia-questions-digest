@@ -3,7 +3,7 @@ title: "Sports Trivia Night: A Plan That Works for Fans and Non-Fans"
 description: "Plan a sports trivia night non-fans can enjoy: three difficulty tiers with answers, mixed-fan rules and a closest-number tiebreaker."
 published: "2026-11-18"
 tool: trivia-night
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 **A sports trivia round works for a mixed room if you split the questions into three tiers: rules anyone has seen, history that fans know, and records for the experts.** Give each tier its own round, and play them in that order. The non-fans score early and stay in the game; the fans get their questions when they have already been warmed up.
@@ -69,6 +69,10 @@ Keep this round short. It is where the experts earn their points, and where a no
 If two teams are level after round 3, ask a question with a numeric answer and award the win to the closest guess without going over. A good one: how many Olympic medals did Michael Phelps win? The answer is 28. Even a team that doesn't know it can estimate, so the tiebreaker is fair.
 
 For the rest of the evening, see [how to host a trivia night](/guides/how-to-host-a-trivia-night/) and [trivia round ideas](/guides/trivia-round-ideas/). Ready-made questions are on the [sports trivia](/trivia/sports-trivia/) page.
+
+## Check each question before the night
+
+Sports answers are challenged more than most, usually by someone who is partly right. Read each question as a skeptic would. Does it say which competition, such as the men's or women's event? Does it say which era, since rules on points and distances have changed in several sports? Is there a second accepted answer? Write that on your sheet so you can rule at once.
 
 ## Sources
 

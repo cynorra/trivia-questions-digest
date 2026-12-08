@@ -3,7 +3,7 @@ title: "How to Plan a Christmas Trivia Night (With Rounds and Questions)"
 description: "A plan for a Christmas trivia game for adults, families or the office: five festive rounds, a picture round, holiday tiebreakers, prizes and timing."
 published: 2026-11-02
 tool: holidays
-updated: "2026-11-18"
+updated: 2026-12-09
 ---
 
 Ninety minutes is enough for a good Christmas quiz, and the evening comes together around one tiebreaker: how many gifts are given in total in "The Twelve Days of Christmas"? The answer is 364. Everything else is five rounds of eight questions, and you can take the questions straight from our [Christmas trivia](/trivia/christmas-trivia/) set. Here is the night in the order it happens.
@@ -51,5 +51,15 @@ A box of chocolates or a silly trophy is plenty. General advice on timing and sc
 **At the office:** keep to three rounds and 30 minutes, mix departments in every team, and use multiple choice so nobody feels put on the spot.
 
 **With family:** pair children with adults, read the movie round first, and let younger players shout out the easy song answers for a bonus point. Keep a few general questions from [today's quiz](/daily-trivia/) in reserve for anyone who has had enough of Christmas.
+
+## Before the night
+
+Do three things the day before. First, read every question aloud once; anything you stumble over needs rewording. Second, check the answers that have a date or a record attached, since these are the ones a table will challenge. Third, print one answer sheet per team per round, with numbered lines, so marking takes a minute instead of five.
+
+Bring spare pens, a way to play the song clips that you have tested in the room, and a simple scoreboard everyone can see. Decide in advance how you will treat phones (face down on the table is enough for most groups), spelling (accept anything recognizable) and disputes (the quizmaster's sheet is final).
+
+## If something goes wrong
+
+Timing slips are the usual problem. If you are behind at the break, cut two questions from the movie round and keep the finale intact. If one team is running away with it, the double-points last round already helps; you can also add a single wager question where teams stake some of their points. If an answer is genuinely disputed and you cannot settle it, give the point to everyone and move on. Nobody remembers the extra point, but they do remember an argument.
 
 For related coverage, see our guide on [The Real History of Thanksgiving: What Happened in 1621](/guides/history-of-thanksgiving/).

@@ -2,7 +2,7 @@
 title: "US Presidents in Order, With Tricks to Remember Them"
 description: "All 47 US presidencies in order with their years in office, the presidents who served twice, the ones who died in office, and memory tricks for a presidents quiz."
 published: 2026-11-02
-updated: "2026-11-18"
+updated: 2026-12-09
 tool: knowledge
 ---
 
@@ -65,3 +65,9 @@ The two Roosevelts are separated by a generation; between Teddy and Hoover come 
 ## Testing yourself
 
 Cover the years and recite one chapter at a time, then test yourself with the presidents questions in our [history trivia](/trivia/history-trivia/) and in [today's quiz](/daily-trivia/), which often includes a history question.
+
+## Links that join the chapters
+
+Quizzes often ask who came before or after someone, so learn the joins between chapters: Monroe hands to John Quincy Adams, Polk to Taylor, Buchanan to Lincoln, Hayes to Garfield, McKinley to Theodore Roosevelt, Hoover to Franklin Roosevelt, and Ford to Carter. Those seven handovers are enough to restart the list from any point if you lose your place.
+
+Vice presidents who took over after a death or resignation make another useful set: Tyler, Fillmore, Andrew Johnson, Arthur, Theodore Roosevelt, Coolidge, Truman, Lyndon Johnson and Ford. There are nine of them, one more than the number who died in office, because Ford succeeded a president who resigned.

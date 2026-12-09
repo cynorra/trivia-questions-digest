@@ -23,6 +23,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 // @ts-ignore plain .mjs shared with tools/content-audit.mjs
 import { gateGuide } from '../lib/content-quality.mjs';
+import { evidenceProblems } from '../lib/evidence-checks.mjs';
 import { initGemini, callGemini, slugify, isDuplicateTopic, fetchAllArticles, upsertArticle, SITE_NAME, SITE_NICHE, type ArticleRow } from './lib/shared';
 import { TOPICS } from './topics';
 import { findTopicIssues, type SiteTopic } from './lib/topic-intent';
@@ -102,6 +103,7 @@ ${layout.faq
 - Internal links (REQUIRED, checked automatically): at least 1 link to a question page or quiz page named in the DATA blocks (do not invent other pages), and at least 2 links to other guides from the list below (1 if the list has fewer than 3). Put them inside the sentences where the reader would want that page, with descriptive anchor text (never "click here"). Copy every path exactly:
 ${links || '- (none yet)'}
 - Do not start with "In this article", "Whether you", "Are you", or any sentence about the article itself.
+- Evidence rules: no LaTeX or dollar-sign formulas, no durability or "up to N%" claims, and avoid commanding words (never, must, strictly); say what is usual instead.
 - Never claim to be official, never use the words guarantee/guaranteed.
 ${feedback ? `\nYOUR PREVIOUS DRAFT FAILED THESE CHECKS — fix every one:\n${feedback}\n` : ''}${prev ? `\nPREVIOUS bodyHtml (keep what is good, fix the failures above, and EXPAND it: the new bodyHtml must be longer than this one, not shorter):\n${prev}\n` : ''}`;
 }
@@ -147,6 +149,8 @@ function validate(a: { html: string; title: string; description: string }, d: Dr
   issues.push(...findUnsupportedClaims(plain));
   issues.push(...findTitlePromiseIssues(a.title, a.html));
   issues.push(...findHypeIssues(plain, 'body'));
+  // Evidence rules shared across the sites: raw LaTeX, commanding voice, unsourced durability or percentage claims.
+  issues.push(...evidenceProblems({ title: a.title, description: a.description }, plain, '', { brands: false }).map((e: string) => `evidence: ${e}`));
   issues.push(...findFieldClaimIssues({ title: a.title, metaDescription: a.description, faqs }));
   issues.push(...findBrokenInternalLinks(a.html, corpus.slugs));
   issues.push(...findInternalLinkIssues(a.html, corpus.slugs));

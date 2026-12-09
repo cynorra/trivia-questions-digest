@@ -70,4 +70,8 @@ Name the family first, then the country: a green, yellow and red flag with a bla
 
 For related coverage, see our guide on [Countries With More Than One Capital, and Why](/guides/countries-with-more-than-one-capital/).
 
+## Sources
+
+- [List of national flags of sovereign states](https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states), Wikipedia. Image and description of each national flag.
+
 For related coverage, see our guide on [World Capitals That Trip Everyone Up](/guides/world-capitals-people-get-wrong/).

@@ -70,4 +70,9 @@ Once Europe feels solid, the [flag quiz](/flag-quiz/) and the [world capitals qu
 
 Day 1, the Balkans. Day 2, repeat the Balkans, then add Slovakia, Czechia, Hungary and Poland. Day 3, the microstates. Day 4, the east and the Baltic states. Day 5, the north. Day 6, the western countries. Day 7, the full quiz twice, studying your misses between the two rounds. Each session takes about ten minutes.
 
+## Sources
+
+- [United Nations: member states](https://www.un.org/en/about-us/member-states), United Nations. The list of member states that the country counts follow.
+- [List of sovereign states in Europe](https://en.wikipedia.org/wiki/List_of_sovereign_states_in_Europe), Wikipedia. Which states count as European and the transcontinental cases.
+
 For related coverage, see our guide on [Hard Geography Questions Most People Get Wrong (With Answers)](/guides/hard-geography-questions/).

@@ -62,4 +62,8 @@ Bring spare pens, a way to play the song clips that you have tested in the room,
 
 Timing slips are the usual problem. If you are behind at the break, cut two questions from the movie round and keep the finale intact. If one team is running away with it, the double-points last round already helps; you can also add a single wager question where teams stake some of their points. If an answer is genuinely disputed and you cannot settle it, give the point to everyone and move on. Nobody remembers the extra point, but they do remember an argument.
 
+## Sources
+
+- [Christmas traditions](https://en.wikipedia.org/wiki/Christmas_traditions), Wikipedia. Reference for customs used in the traditions round.
+
 For related coverage, see our guide on [The Real History of Thanksgiving: What Happened in 1621](/guides/history-of-thanksgiving/).

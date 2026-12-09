@@ -84,4 +84,8 @@ For related coverage, see our guide on [US State Capitals: Memory Tricks for All
 
 For related coverage, see our guide on [States That Border Canada and Mexico: The Full Lists](/guides/states-that-border-canada-and-mexico/).
 
+## Sources
+
+- [Thirteen Colonies](https://en.wikipedia.org/wiki/Thirteen_Colonies), Wikipedia. Names, founding dates and regions of the colonies.
+
 For related coverage, see our guide on [US Regions: Which States Are in Each Census Region and Division](/guides/us-census-regions-and-divisions/).

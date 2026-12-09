@@ -77,4 +77,8 @@ Which region has the most states? The South, with 16. Which has the fewest? The 
 
 For related coverage, see our guide on [States That Border Canada and Mexico: The Full Lists](/guides/states-that-border-canada-and-mexico/).
 
+## Sources
+
+- [Census regions and divisions of the United States](https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf), U.S. Census Bureau. The official map of the four regions and nine divisions.
+
 For related coverage, see our guide on [The 13 Colonies on the Map: Names, Groups and Founding Order](/guides/the-13-colonies-on-the-map/).

@@ -65,4 +65,9 @@ Was turkey definitely served? Not definitely: the letter says fowl, and a separa
 
 For related coverage, see our guide on [Christmas Traditions Around the World: Facts for Trivia](/guides/christmas-traditions-around-the-world/).
 
+## Sources
+
+- [The history of Thanksgiving](https://www.history.com/topics/thanksgiving/history-of-thanksgiving), History.com. Overview of the 1621 harvest feast and the national holiday.
+- [Thanksgiving](https://en.wikipedia.org/wiki/Thanksgiving), Wikipedia. Origins and the 1863 national proclamation.
+
 For related coverage, see our guide on [How to Plan a Christmas Trivia Night (With Rounds and Questions)](/guides/christmas-trivia-night/).

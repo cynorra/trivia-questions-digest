@@ -73,4 +73,8 @@ For related coverage, see our guide on [The Planets in Order: Sizes, Moons and F
 
 For related coverage, see our guide on [US Presidents in Order, With Tricks to Remember Them](/guides/us-presidents-in-order/).
 
+## Sources
+
+- [Books of the Bible](https://en.wikipedia.org/wiki/Books_of_the_Bible), Wikipedia. The order and count of books in the Protestant canon and how other traditions differ.
+
 For related coverage, see our guide on [World War II Timeline: Key Dates and Facts for Trivia](/guides/world-war-2-timeline/).

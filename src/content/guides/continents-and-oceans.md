@@ -65,4 +65,9 @@ For related coverage, see our guide on [South and Central America Map Guide: Eve
 
 For related coverage, see our guide on [Hard Geography Questions Most People Get Wrong (With Answers)](/guides/hard-geography-questions/).
 
+## Sources
+
+- [How many oceans are there?](https://oceanservice.noaa.gov/facts/howmanyoceans.html), NOAA National Ocean Service. Why the world ocean is divided into named oceans.
+- [Continent](https://en.wikipedia.org/wiki/Continent), Wikipedia. Why the number of continents depends on the model used.
+
 For related coverage, see our guide on [How to Learn Every Country in Europe on the Map](/guides/learn-european-countries-on-the-map/).

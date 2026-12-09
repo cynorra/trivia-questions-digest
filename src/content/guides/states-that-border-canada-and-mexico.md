@@ -55,4 +55,9 @@ For related coverage, see our guide on [How to Memorize the 50 States and Where 
 
 For related coverage, see our guide on [The 13 Colonies on the Map: Names, Groups and Founding Order](/guides/the-13-colonies-on-the-map/).
 
+## Sources
+
+- [Canada–United States border](https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border), Wikipedia. Which states touch the border.
+- [Mexico–United States border](https://en.wikipedia.org/wiki/Mexico%E2%80%93United_States_border), Wikipedia. The four states along the border.
+
 For related coverage, see our guide on [US Regions: Which States Are in Each Census Region and Division](/guides/us-census-regions-and-divisions/).

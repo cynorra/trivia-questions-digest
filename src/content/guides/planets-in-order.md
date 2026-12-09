@@ -59,3 +59,8 @@ In 2006 the International Astronomical Union gave "planet" its first formal defi
 Quiz writers tend to ask about the exceptions rather than the order itself. Which planet has the longest day? Venus, which takes about 243 Earth days to turn once. Which has the shortest? Jupiter, at a little under 10 hours. Which planet is nearest in size to Earth? Venus. Which was discovered with the help of mathematics before it was seen? Neptune, found in 1846 close to where calculations said it should be. Which was the first planet discovered with a telescope? Uranus, by William Herschel in 1781.
 
 Two traps are worth a warning. "Which planet is closest to Earth?" has a subtle answer: Venus comes closest of any planet, but averaged over time Mercury is nearer to us. And "How many moons does a planet have?" changes as new ones are confirmed, so a fair quizmaster states the date of the figure or avoids the question.
+
+## Sources
+
+- [The planets](https://science.nasa.gov/solar-system/planets/), NASA. Order, size and facts for each planet.
+- [Planet](https://en.wikipedia.org/wiki/Planet), Wikipedia. The IAU definition of a planet.

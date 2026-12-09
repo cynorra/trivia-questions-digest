@@ -67,4 +67,10 @@ Africa has 16 landlocked countries, more than any other continent, and learning 
 
 For related coverage, see our guide on [South and Central America Map Guide: Every Country, in Order](/guides/central-and-south-america-map-guide/).
 
+## Sources
+
+- [UN geoscheme and M49 standard](https://unstats.un.org/unsd/methodology/m49/), United Nations Statistics Division. The standard regional groupings used for statistics.
+- [United Nations: member states](https://www.un.org/en/about-us/member-states), United Nations. The list of member states that the country counts follow.
+- [List of African countries by area](https://en.wikipedia.org/wiki/List_of_African_countries_by_area), Wikipedia. Size ranking of African countries.
+
 For related coverage, see our guide on [The 7 Continents and 5 Oceans: Sizes, Order and Where They Are](/guides/continents-and-oceans/).

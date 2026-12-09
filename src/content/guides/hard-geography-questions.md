@@ -89,3 +89,9 @@ The [world map quiz](/world-map-quiz/) uses the Equal Earth projection, which ke
 ## How to score yourself
 
 Count your first answers only. Fewer than eight means your mental map relies on the wall map you grew up with, so spend time with a globe. Eight to fourteen is solid; look at which group cost you most and review that one. Fifteen or more means you are ready to be the one writing the questions.
+
+## Sources
+
+- [The World Factbook: countries](https://www.cia.gov/the-world-factbook/countries/), CIA. Country profiles with capitals, borders and geography.
+- [Borders of the continents](https://en.wikipedia.org/wiki/Borders_of_the_continents), Wikipedia. Why continent boundaries are conventions, not facts.
+- [Mercator projection](https://en.wikipedia.org/wiki/Mercator_projection), Wikipedia. How the projection distorts area near the poles.

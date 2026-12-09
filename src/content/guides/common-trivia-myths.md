@@ -57,3 +57,7 @@ They are simple, surprising and easy to repeat, and they get copied from list to
 ## If someone at the table disagrees
 
 Myths are the questions most likely to be challenged, because the person objecting has usually heard the false version many times. Have the explanation ready, not only the verdict, and say where it comes from. If you cannot point to a reliable source on the spot, drop the question from the score and look it up at the break. That costs one point and keeps the room's trust in the rest of your answers.
+
+## Sources
+
+- [List of common misconceptions](https://en.wikipedia.org/wiki/List_of_common_misconceptions), Wikipedia. A cited list of popular beliefs that are false, with the evidence for each.

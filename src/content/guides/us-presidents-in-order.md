@@ -71,3 +71,7 @@ Cover the years and recite one chapter at a time, then test yourself with the pr
 Quizzes often ask who came before or after someone, so learn the joins between chapters: Monroe hands to John Quincy Adams, Polk to Taylor, Buchanan to Lincoln, Hayes to Garfield, McKinley to Theodore Roosevelt, Hoover to Franklin Roosevelt, and Ford to Carter. Those seven handovers are enough to restart the list from any point if you lose your place.
 
 Vice presidents who took over after a death or resignation make another useful set: Tyler, Fillmore, Andrew Johnson, Arthur, Theodore Roosevelt, Coolidge, Truman, Lyndon Johnson and Ford. There are nine of them, one more than the number who died in office, because Ford succeeded a president who resigned.
+
+## Sources
+
+- [List of presidents of the United States](https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States), Wikipedia. The numbered order and terms of every president.

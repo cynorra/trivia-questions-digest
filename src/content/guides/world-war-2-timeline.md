@@ -71,3 +71,7 @@ Behind the front lines, the Enigma code was broken at Bletchley Park, England.
 ## Putting the years in a sentence
 
 If you remember only one line per year, use these: 1939, Poland is invaded; 1940, France falls and Britain holds in the air; 1941, the Soviet Union and the United States are drawn in; 1942, the tide begins to turn at Midway, El Alamein and Stalingrad; 1943, Italy is invaded; 1944, Normandy; 1945, Germany and then Japan surrender.
+
+## Sources
+
+- [Timeline of World War II](https://en.wikipedia.org/wiki/Timeline_of_World_War_II), Wikipedia. Dated sequence of the major events of the war.

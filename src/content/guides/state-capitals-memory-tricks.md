@@ -90,3 +90,7 @@ Some capitals have no famous person or sound to lean on, so make a picture inste
 - **Topeka, Kansas,** and **Lincoln, Nebraska:** stacked like the states, Lincoln above Topeka.
 
 When you review, spend your time only on the misses. Reading all fifty again feels productive, but most of that time goes to pairs you already know. Write each missed pair on a card, shuffle, and retire a card only after you get it right on two different days.
+
+## Sources
+
+- [U.S. states and territories](https://www.usa.gov/states-and-territories), USAGov. Official directory of the states and territories.

@@ -63,3 +63,7 @@ Nepal's flag is the only national flag that isn't a rectangle. It's two stacked 
 **Slovakia and Slovenia.** The names are close and so are the flags. Slovakia's shield shows a double cross on three blue hills. Slovenia's shows a three-peaked mountain with stars above it, and sits higher, overlapping the white and blue stripes.
 
 **Honduras, El Salvador and Nicaragua** share a blue, white, blue pattern from their common history in the Federal Republic of Central America. Honduras has five blue stars in the middle. El Salvador and Nicaragua both place an emblem with a triangle in the center, but El Salvador's emblem is framed by a green wreath, which Nicaragua's does not have.
+
+## Sources
+
+- [List of national flags of sovereign states](https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states), Wikipedia. Image and description of each national flag.

@@ -2,7 +2,7 @@
 title: "How to Memorize the 50 States and Where They Are"
 description: "A region-by-region method to memorize all 50 US states on the map, with anchor states, shape tricks and a practice plan that takes about a week."
 published: 2026-11-09
-updated: "2026-11-18"
+updated: 2026-12-09
 tool: us
 ---
 
@@ -65,3 +65,8 @@ Play the full map with no study first, and aim for 50 on the first try. Short se
 ## After the map: capitals
 
 Once you can place the states, the next step for most people is their capitals. The [state capitals quiz](/state-capitals-quiz/) works the same way, region by region, and the full list of states and capitals is on that page.
+
+## Sources
+
+- [U.S. states and territories](https://www.usa.gov/states-and-territories), USAGov. Official directory of the states and territories.
+- [List of regions of the United States](https://en.wikipedia.org/wiki/List_of_regions_of_the_United_States), Wikipedia. Common regional groupings.

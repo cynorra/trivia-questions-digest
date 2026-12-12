@@ -42,7 +42,7 @@ export const AUTHOR = {
   linkedin: "https://www.linkedin.com/in/ernsmsr/",
   github: "https://github.com/cynorra",
   shortBio:
-    "Computer engineer (M.Sc. student at Kocaeli University, B.Sc. Düzce University) with a double major in industrial engineering. Writes and checks every question on this site, built the daily quiz and the map quiz engine, and cross-checks every country and capital against two datasets.",
+    "Computer engineer (M.Sc. Kocaeli University, B.Sc. Düzce University) with a double major in industrial engineering. Writes and checks every question on this site, built the daily quiz and the map quiz engine, and cross-checks every country and capital against two datasets.",
 };
 
 export const NAV = [

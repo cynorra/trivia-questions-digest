@@ -1,7 +1,6 @@
 {
-  "lastPushed": "2026-12-11",
+  "lastPushed": "2026-12-12",
   "queue": [
-    "world-capitals-people-get-wrong",
     "us-census-regions-and-divisions",
     "states-that-border-canada-and-mexico",
     "african-countries-by-region",
@@ -28,5 +27,6 @@
     "world-war-2-timeline",
     "christmas-traditions-around-the-world",
     "how-to-memorize-the-50-states"
-  ]
+  ],
+  "pushedToday": 1
 }

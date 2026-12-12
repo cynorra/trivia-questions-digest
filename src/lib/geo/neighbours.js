@@ -42,9 +42,9 @@ export function countryHighlights(countries) {
   const single = rows.filter((r) => r.borders.length === 1).map((r) => `${r.name} (${r.borders[0]})`);
   const out = [
     `Largest by area: ${list.format(bySize.slice(0, 3).map((r) => `${r.name} (${km2(r.area)})`))}.`,
-    `Smallest by area: ${list.format(bySize.slice(-3).reverse().map((r) => `${r.name} (${km2(r.area)})`))}. These are the easiest to miss on the map, so learn what surrounds them.`,
+    `Smallest by area: ${list.format(bySize.slice(-3).reverse().map((r) => `${r.name} (${km2(r.area)})`))}.`,
   ];
-  if (most >= 3) out.push(`Most land neighbors: ${list.format(rows.filter((r) => r.borders.length === most).map((r) => r.name))}, with ${most}. A country like this is a good anchor: place it first, then work around its borders.`);
+  if (most >= 3) out.push(`Most land neighbors: ${list.format(rows.filter((r) => r.borders.length === most).map((r) => r.name))}, with ${most}.`);
   if (single.length) out.push(`Only one land neighbor: ${list.format(single)}.`);
   if (islands.length) out.push(`No land border at all (${islands.length}): ${list.format(islands)}.`);
   return out;

@@ -80,12 +80,6 @@ Different books give slightly different years for some colonies, depending on wh
 
 People often put Delaware in New England and Maryland in the Middle group. In the usual classroom grouping, Delaware belongs to the Middle colonies and Maryland to the Southern colonies, even though they are next-door neighbors. If your class or textbook groups them differently, follow it, and note that the total is still thirteen.
 
-For related coverage, see our guide on [US State Capitals: Memory Tricks for All 50, Region by Region](/guides/state-capitals-memory-tricks/).
-
-For related coverage, see our guide on [States That Border Canada and Mexico: The Full Lists](/guides/states-that-border-canada-and-mexico/).
-
 ## Sources
 
 - [Thirteen Colonies](https://en.wikipedia.org/wiki/Thirteen_Colonies), Wikipedia. Names, founding dates and regions of the colonies.
-
-For related coverage, see our guide on [US Regions: Which States Are in Each Census Region and Division](/guides/us-census-regions-and-divisions/).

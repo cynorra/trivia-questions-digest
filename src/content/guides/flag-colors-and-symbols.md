@@ -68,10 +68,6 @@ Stars deserve a second look too. The United States has 50, one for each state. B
 
 Name the family first, then the country: a green, yellow and red flag with a black star in the middle (pan-African, Ghana); a cross offset toward the pole, yellow on blue (Nordic, Sweden); yellow, blue and red stripes with an arc of white stars (Gran Colombia, Venezuela); red, white, green and black with a red band by the pole (pan-Arab, United Arab Emirates). If you can say the family before the name, a wrong guess still leaves you in the right part of the world.
 
-For related coverage, see our guide on [Countries With More Than One Capital, and Why](/guides/countries-with-more-than-one-capital/).
-
 ## Sources
 
 - [List of national flags of sovereign states](https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states), Wikipedia. Image and description of each national flag.
-
-For related coverage, see our guide on [World Capitals That Trip Everyone Up](/guides/world-capitals-people-get-wrong/).

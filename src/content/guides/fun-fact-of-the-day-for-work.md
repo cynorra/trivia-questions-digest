@@ -66,9 +66,3 @@ Three problems account for most drop-offs. **Nobody replies.** Ask a question in
 If a colleague corrects a fact, thank them and post the correction the next day. A team that sees mistakes fixed openly trusts the next fact more, and the correction often starts a better conversation than the original did.
 
 For distributed teams in several time zones, post in writing at one fixed time and leave the guess open for the whole day, revealing the answer with the next day's post. Nobody has to be online at a particular minute to take part.
-
-For related coverage, see our guide on [Fun Facts About Yourself: 50 Examples for Icebreakers](/guides/fun-facts-about-yourself/).
-
-For related coverage, see our guide on [How to Run a Trivia Game for Seniors That Everyone Enjoys](/guides/trivia-for-seniors-guide/).
-
-For related coverage, see our guide on [Sports Trivia Night: A Plan That Works for Fans and Non-Fans](/guides/sports-trivia-night-designing-balanced-rounds-for-every-fan/).

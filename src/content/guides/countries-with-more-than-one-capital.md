@@ -63,9 +63,3 @@ The same care applies to older questions in a question bank. A capital that move
 
 - [List of countries with multiple capitals](https://en.wikipedia.org/wiki/List_of_countries_with_multiple_capitals), Wikipedia. South Africa, Bolivia, the Netherlands, Benin, Sri Lanka, Eswatini, Malaysia and the other cases in this guide.
 - [Astana](https://en.wikipedia.org/wiki/Astana), Wikipedia. The 1997 move, the 1998 name, and the 2019 and 2022 changes.
-
-For related coverage, see our guide on [Flag Colors and Symbols: What They Mean and Why They Repeat](/guides/flag-colors-and-symbols/).
-
-For related coverage, see our guide on [Flags That Look Alike and How to Tell Them Apart](/guides/flags-that-look-alike/).
-
-For related coverage, see our guide on [World Capitals That Trip Everyone Up](/guides/world-capitals-people-get-wrong/).

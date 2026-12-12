@@ -63,11 +63,7 @@ Since 1970, some Native people and supporters have gathered at Plymouth on Thank
 
 Was turkey definitely served? Not definitely: the letter says fowl, and a separate account by William Bradford mentions wild turkeys in the colony that autumn without describing the feast. Did the colonists call it the first Thanksgiving? No. Is Plymouth the only claimant to an early thanksgiving? No: places in Virginia and Florida point to earlier religious observances of their own.
 
-For related coverage, see our guide on [Christmas Traditions Around the World: Facts for Trivia](/guides/christmas-traditions-around-the-world/).
-
 ## Sources
 
 - [The history of Thanksgiving](https://www.history.com/topics/thanksgiving/history-of-thanksgiving), History.com. Overview of the 1621 harvest feast and the national holiday.
 - [Thanksgiving](https://en.wikipedia.org/wiki/Thanksgiving), Wikipedia. Origins and the 1863 national proclamation.
-
-For related coverage, see our guide on [How to Plan a Christmas Trivia Night (With Rounds and Questions)](/guides/christmas-trivia-night/).

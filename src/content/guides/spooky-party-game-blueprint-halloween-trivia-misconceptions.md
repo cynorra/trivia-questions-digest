@@ -63,5 +63,3 @@ Eight points or more wins a prize. For a longer evening, add a costume round and
 - [Bram Stoker](https://en.wikipedia.org/wiki/Bram_Stoker) and [Dracula](https://en.wikipedia.org/wiki/Dracula), Wikipedia. Stoker never visited Eastern Europe; the Demeter and Whitby.
 - [Frankenstein](https://en.wikipedia.org/wiki/Frankenstein), Wikipedia. 1816, the contest with Byron, and anonymous publication in 1818.
 - [Day of the Dead](https://en.wikipedia.org/wiki/Day_of_the_Dead), Wikipedia. The dates, November 1 and 2.
-
-For related coverage, see our guide on [How to Get Better at Trivia: 9 Habits of Strong Players](/guides/how-to-get-better-at-trivia/).

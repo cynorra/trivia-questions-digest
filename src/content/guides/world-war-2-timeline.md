@@ -2,7 +2,7 @@
 title: "World War II Timeline: Key Dates and Facts for Trivia"
 description: "A clear World War II timeline from the invasion of Poland in 1939 to Japan's surrender in 1945, with the dates, battles and leaders that come up in trivia."
 published: 2026-11-02
-updated: 2026-12-09
+updated: 2026-12-12
 tool: knowledge
 ---
 
@@ -12,7 +12,7 @@ Instead of a single year-by-year list, this guide follows the war theater by the
 
 ## Key World War 2 dates at a glance
 
-If you need the essential dates for WW2 and Second World War milestones in one quick reference:
+The six dates quiz questions ask about most:
 
 - **September 1, 1939:** World War II begins as Germany invades Poland.
 - **September 3, 1939:** Britain and France declare war on Germany.

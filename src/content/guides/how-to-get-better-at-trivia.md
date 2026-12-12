@@ -56,5 +56,3 @@ For random practice, use the [random trivia question generator](/random-trivia-q
 ## Keep a miss list
 
 The single most useful tool is a short list of questions you got wrong, written as question and answer. Review it twice a week and cross an entry off only after you have answered it correctly on two separate days. The list shows your real weak spots, which are often different from the ones you would guess. If half your misses are dates, study by decade; if they are place names, spend a few minutes with a map; if they are names of people, attach each to one thing they did.
-
-For related coverage, see our guide on [Fun Fact of the Day for Work: How to Run It (With 12 Starters)](/guides/fun-fact-of-the-day-for-work/).

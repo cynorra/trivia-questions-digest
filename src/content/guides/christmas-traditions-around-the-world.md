@@ -79,5 +79,3 @@ For a quiz, the safest questions name the country and the date together, such as
 
 - [History of Christmas](https://www.history.com/topics/christmas/history-of-christmas), History.com. Background on how Christmas customs developed.
 - [Christmas worldwide](https://en.wikipedia.org/wiki/Christmas_worldwide), Wikipedia. Customs by country.
-
-For related coverage, see our guide on [The Real History of Thanksgiving: What Happened in 1621](/guides/history-of-thanksgiving/).

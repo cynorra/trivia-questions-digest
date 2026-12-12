@@ -65,5 +65,3 @@ Timing slips are the usual problem. If you are behind at the break, cut two ques
 ## Sources
 
 - [Christmas traditions](https://en.wikipedia.org/wiki/Christmas_traditions), Wikipedia. Reference for customs used in the traditions round.
-
-For related coverage, see our guide on [The Real History of Thanksgiving: What Happened in 1621](/guides/history-of-thanksgiving/).

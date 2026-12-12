@@ -2,7 +2,7 @@
 title: "Flags That Look Alike and How to Tell Them Apart"
 description: "The world flags that look almost the same, from Chad and Romania to Indonesia and Monaco, and the one detail that separates each pair in a flag quiz."
 published: 2026-11-07
-updated: 2026-12-09
+updated: 2026-12-12
 tool: flags-capitals
 ---
 
@@ -30,7 +30,7 @@ The fix isn't to memorize every flag separately. It's to learn the confusable on
 
 ## When only the emblem differs
 
-**The pan-Slavic tricolors.** Russia, Slovakia, Slovenia and Serbia all use white, blue and red stripes. Russia's is plain; Slovakia, Slovenia and Serbia each add a coat of arms toward the flagpole.
+**The pan-Slavic tricolors.** Russia, Slovakia and Slovenia all use white, blue and red horizontal stripes, in that order from the top. Russia's is plain; Slovakia and Slovenia add a shield on the flagpole side. Serbia uses the same three colors upside down (red, blue, white) and also carries its coat of arms.
 
 **Australia and New Zealand.** Both show the British Union Jack in the corner and the stars of the Southern Cross. Australia's flag adds a large seven-pointed star beneath the Union Jack and uses white stars; New Zealand's has four red stars outlined in white.
 
@@ -56,7 +56,7 @@ Nepal's flag is the only national flag that isn't a rectangle. It's two stacked 
 2. When you miss a flag, find its twin in the "Every flag in the quiz" list on the same page and say the difference out loud.
 3. Do a round of the [daily geography quiz](/daily-geography-quiz/), which includes three flags every day.
 
-## Two more pairs worth knowing
+## Three more groups worth knowing
 
 **Mali, Guinea and Senegal.** All use green, yellow and red vertical stripes in some arrangement. Mali runs green, yellow, red from the pole. Guinea is the mirror image: red, yellow, green. Senegal has Mali's order with a green star in the middle.
 

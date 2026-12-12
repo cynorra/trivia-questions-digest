@@ -75,10 +75,6 @@ Learning nine small groups is easier than learning four large ones.
 
 Which region has the most states? The South, with 16. Which has the fewest? The Northeast, with 9. Which division is Missouri in? West North Central, so it counts as the Midwest even though many people think of it as a border state. Where is West Virginia? South. Is Arizona in the South? No: the Census puts it in the West, in the Mountain division, although it is often called part of the Southwest.
 
-For related coverage, see our guide on [States That Border Canada and Mexico: The Full Lists](/guides/states-that-border-canada-and-mexico/).
-
 ## Sources
 
 - [Census regions and divisions of the United States](https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf), U.S. Census Bureau. The official map of the four regions and nine divisions.
-
-For related coverage, see our guide on [The 13 Colonies on the Map: Names, Groups and Founding Order](/guides/the-13-colonies-on-the-map/).

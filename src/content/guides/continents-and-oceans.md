@@ -59,15 +59,7 @@ Move to countries one continent at a time: the [Africa](/africa-map-quiz/), [Asi
 
 A last check before a quiz: say the seven continents from largest to smallest, then the five oceans the same way (Pacific, Atlantic, Indian, Southern, Arctic).
 
-For related coverage, see our guide on [Asian Countries on the Map, Region by Region](/guides/asian-countries-by-region/).
-
-For related coverage, see our guide on [South and Central America Map Guide: Every Country, in Order](/guides/central-and-south-america-map-guide/).
-
-For related coverage, see our guide on [Hard Geography Questions Most People Get Wrong (With Answers)](/guides/hard-geography-questions/).
-
 ## Sources
 
 - [How many oceans are there?](https://oceanservice.noaa.gov/facts/howmanyoceans.html), NOAA National Ocean Service. Why the world ocean is divided into named oceans.
 - [Continent](https://en.wikipedia.org/wiki/Continent), Wikipedia. Why the number of continents depends on the model used.
-
-For related coverage, see our guide on [How to Learn Every Country in Europe on the Map](/guides/learn-european-countries-on-the-map/).

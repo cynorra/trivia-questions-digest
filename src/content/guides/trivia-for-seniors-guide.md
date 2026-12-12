@@ -61,9 +61,3 @@ For a bigger evening with family members of all ages, see [how to host a trivia 
 Some groups include people living with memory loss or hearing difficulties, and small changes help everyone without singling anyone out. Use questions where the answer is a familiar word or name, and offer two choices instead of four. Give the first half of a well-known saying or song title and let the room finish it. Show a picture of the thing you are asking about. Allow silence: a slow answer is still an answer.
 
 Sit people with hearing difficulties close to the reader, with their better ear toward you, and keep background music off while questions are read. Avoid questions that depend on recent events or on someone's own life details, which can feel like a test. If a participant gives a wrong answer with a good story attached, enjoy the story first and mention the answer lightly afterwards. If someone seems tired or upset, change to a music clip or wrap up early; a short session that ends happily brings people back next week.
-
-For related coverage, see our guide on [How to Write Good Trivia Questions (With Examples)](/guides/how-to-write-trivia-questions/).
-
-For related coverage, see our guide on [Sports Trivia Night: A Plan That Works for Fans and Non-Fans](/guides/sports-trivia-night-designing-balanced-rounds-for-every-fan/).
-
-For related coverage, see our guide on [Bible Trivia for Small Groups: A 45-Minute Session Plan](/guides/bible-trivia-questions-for-small-groups-a-study-guide/).

@@ -45,7 +45,8 @@ const articles: Loader = {
           draft: false,
         },
       });
-      const body = rewriteLegacyLinks(row.body_md);
+      // Old link-engine filler ("For related coverage, see our guide on ..."): the page already lists related guides.
+      const body = rewriteLegacyLinks(row.body_md).replace(/\n*For related coverage, see our guide on [^\n]*/g, "");
       store.set({
         id: row.slug,
         data,

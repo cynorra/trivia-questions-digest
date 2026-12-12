@@ -77,5 +77,3 @@ For timing, scoring and the rules to read out, see [how to host a trivia night](
 Pick four rounds: one easy opener, one picture or music round to change the pace, one subject round suited to the people in the room, and one closing round where the points are worth more. Eight questions a round is enough. Check that no two neighboring rounds test the same skill, so a team that struggles with one gets a different kind of chance straight away.
 
 Whatever you choose, try each format on one person first. A round that takes two minutes to explain is too complicated for a noisy room, and anagrams or connections that look easy to the writer are often far harder for a team seeing them for the first time. If your tester is stuck on more than half, add a hint or swap the round for a simpler one.
-
-For related coverage, see our guide on [How to Run a Trivia Game for Seniors That Everyone Enjoys](/guides/trivia-for-seniors-guide/).

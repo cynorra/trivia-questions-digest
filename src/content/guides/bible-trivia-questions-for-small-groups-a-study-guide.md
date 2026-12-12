@@ -86,5 +86,3 @@ For a new or mixed group, offer three choices per question and let teams use the
 - [Bible Gateway: John 11:35](https://www.biblegateway.com/passage/?search=John+11%3A35&version=NIV), [Genesis 6-9](https://www.biblegateway.com/passage/?search=Genesis+6-9&version=NIV), [Luke 19:1-10](https://www.biblegateway.com/passage/?search=Luke+19%3A1-10&version=NIV) and [Jonah 1:17](https://www.biblegateway.com/passage/?search=Jonah+1%3A17&version=NIV). The passages the answers and references point to. Other references can be read the same way on Bible Gateway.
 - [Jesus wept](https://en.wikipedia.org/wiki/Jesus_wept), Wikipedia. The verse is the shortest in the English Bible.
 - [Book of Esther](https://en.wikipedia.org/wiki/Book_of_Esther), Wikipedia. Esther and Song of Songs are the only books of the Hebrew Bible that do not mention God explicitly.
-
-For related coverage, see our guide on [Movie Trivia Night: How to Write a Quote Round That Does Not Start Arguments](/guides/movie-trivia-night-building-a-round-around-famous-lines/).

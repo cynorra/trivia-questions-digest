@@ -49,15 +49,7 @@ The border states make good anchors when you learn the map. In the [US states ma
 
 Say "13 north, 4 south" until it is automatic, then check yourself with letters. The Mexican four, from west to east, are California, Arizona, New Mexico and Texas, which spells CANT: you cannot touch both borders, and indeed no state does. For the north, group them as Alaska on its own, five in the west and plains (Washington, Idaho, Montana, North Dakota, Minnesota), four around the lakes (Michigan, Ohio, Pennsylvania, New York) and three in New England (Vermont, New Hampshire, Maine). One, five, four and three make thirteen.
 
-For related coverage, see our guide on [US State Capitals: Memory Tricks for All 50, Region by Region](/guides/state-capitals-memory-tricks/).
-
-For related coverage, see our guide on [How to Memorize the 50 States and Where They Are](/guides/how-to-memorize-the-50-states/).
-
-For related coverage, see our guide on [The 13 Colonies on the Map: Names, Groups and Founding Order](/guides/the-13-colonies-on-the-map/).
-
 ## Sources
 
 - [Canada–United States border](https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border), Wikipedia. Which states touch the border.
 - [Mexico–United States border](https://en.wikipedia.org/wiki/Mexico%E2%80%93United_States_border), Wikipedia. The four states along the border.
-
-For related coverage, see our guide on [US Regions: Which States Are in Each Census Region and Division](/guides/us-census-regions-and-divisions/).

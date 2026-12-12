@@ -57,7 +57,3 @@ Small countries such as Bahrain, Singapore and the Maldives appear as dots; on a
 
 - [United Nations: member states](https://www.un.org/en/about-us/member-states), United Nations. The list of member states that the country counts follow.
 - [Landlocked country](https://en.wikipedia.org/wiki/Landlocked_country), Wikipedia. Which countries have no ocean coast, and the two doubly landlocked countries, including Uzbekistan.
-
-For related coverage, see our guide on [African Countries by Region: A Map Guide to All 54](/guides/african-countries-by-region/).
-
-For related coverage, see our guide on [How to Learn Every Country in Europe on the Map](/guides/learn-european-countries-on-the-map/).

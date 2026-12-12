@@ -82,5 +82,3 @@ A last habit that helps: when you miss one, write down the country, not just the
 - [List of national capitals](https://en.wikipedia.org/wiki/List_of_national_capitals), Wikipedia. The capitals in the four rounds.
 - [List of countries with multiple capitals](https://en.wikipedia.org/wiki/List_of_countries_with_multiple_capitals), Wikipedia. Côte d'Ivoire, Tanzania and the other special cases.
 - [United Nations: member states](https://www.un.org/en/about-us/member-states), United Nations. The list of member states that the country counts follow.
-
-For related coverage, see our guide on [Flag Colors and Symbols: What They Mean and Why They Repeat](/guides/flag-colors-and-symbols/).

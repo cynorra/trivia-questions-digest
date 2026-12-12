@@ -69,12 +69,6 @@ Reciting the list from the start is the easy direction. Quizzes usually jump in 
 
 Two mix-ups are worth fixing early. Job is pronounced with a long "o" and sits among the poetry books, not the history books. And Philippians and Philemon are different letters: Philippians was written to a church, Philemon to one person, and six other letters of Paul sit between them. If you lose your place in the middle of the Minor Prophets, split them into four sets of three and learn one set at a time.
 
-For related coverage, see our guide on [The Planets in Order: Sizes, Moons and Facts for Space Trivia](/guides/planets-in-order/).
-
-For related coverage, see our guide on [US Presidents in Order, With Tricks to Remember Them](/guides/us-presidents-in-order/).
-
 ## Sources
 
 - [Books of the Bible](https://en.wikipedia.org/wiki/Books_of_the_Bible), Wikipedia. The order and count of books in the Protestant canon and how other traditions differ.
-
-For related coverage, see our guide on [World War II Timeline: Key Dates and Facts for Trivia](/guides/world-war-2-timeline/).

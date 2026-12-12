@@ -60,9 +60,3 @@ Which Central American country has no Pacific coast? Belize. Which South America
 - [South America](https://en.wikipedia.org/wiki/South_America), Wikipedia. The continent has twelve sovereign countries.
 - [Central America](https://en.wikipedia.org/wiki/Central_America), Wikipedia. Central America is usually defined as seven countries.
 - [Landlocked country](https://en.wikipedia.org/wiki/Landlocked_country), Wikipedia. Bolivia and Paraguay as South America's landlocked countries.
-
-For related coverage, see our guide on [African Countries by Region: A Map Guide to All 54](/guides/african-countries-by-region/).
-
-For related coverage, see our guide on [Asian Countries on the Map, Region by Region](/guides/asian-countries-by-region/).
-
-For related coverage, see our guide on [The 7 Continents and 5 Oceans: Sizes, Order and Where They Are](/guides/continents-and-oceans/).

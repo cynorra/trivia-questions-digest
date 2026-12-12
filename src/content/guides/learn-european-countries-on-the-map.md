@@ -74,5 +74,3 @@ Day 1, the Balkans. Day 2, repeat the Balkans, then add Slovakia, Czechia, Hunga
 
 - [United Nations: member states](https://www.un.org/en/about-us/member-states), United Nations. The list of member states that the country counts follow.
 - [List of sovereign states in Europe](https://en.wikipedia.org/wiki/List_of_sovereign_states_in_Europe), Wikipedia. Which states count as European and the transcontinental cases.
-
-For related coverage, see our guide on [Hard Geography Questions Most People Get Wrong (With Answers)](/guides/hard-geography-questions/).

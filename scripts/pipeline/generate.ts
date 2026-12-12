@@ -25,7 +25,7 @@ import { join } from 'node:path';
 import { gateGuide } from '../lib/content-quality.mjs';
 import { evidenceProblems, untrustedLinks, tableProblems } from '../lib/evidence-checks.mjs';
 // @ts-ignore shared JS module
-import { styleProblems } from '../lib/style-checks.mjs';
+import { styleProblems, offTopicSections } from '../lib/style-checks.mjs';
 
 // Publishers a guide may link to (.gov is always allowed).
 const TRUSTED_HOSTS = ["wikipedia.org", "un.org", "biblegateway.com", "history.com", "britannica.com", "nasa.gov", "noaa.gov", "si.edu", "smithsonianmag.com", "loc.gov", "nationalgeographic.com", "nobelprize.org", "olympics.com", "who.int", "census.gov", "bbc.co.uk", "nps.gov", "worldbank.org"];
@@ -159,6 +159,7 @@ function validate(a: { html: string; title: string; description: string }, d: Dr
   // Links only to known publishers (generated drafts invented look-alike domains on another site), and well-formed tables.
   issues.push(...untrustedLinks(a.html, TRUSTED_HOSTS), ...tableProblems(a.html));
   issues.push(...styleProblems({ title: a.title, description: a.description, body: a.html }).map((e: string) => `style: ${e}`));
+  issues.push(...offTopicSections({ title: a.title, body: a.html }));
   issues.push(...findFieldClaimIssues({ title: a.title, metaDescription: a.description, faqs }));
   issues.push(...findBrokenInternalLinks(a.html, corpus.slugs));
   issues.push(...findInternalLinkIssues(a.html, corpus.slugs));

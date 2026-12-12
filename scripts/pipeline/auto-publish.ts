@@ -29,6 +29,8 @@ import { findUnsupportedClaims } from './lib/claims-check';
 import { findHypeIssues, findFieldClaimIssues, findBrokenInternalLinks } from './lib/hype-check';
 import { FACTS, findFactIssues } from './lib/facts';
 import { AUDIT_CONTEXT } from './lib/evidence';
+// @ts-ignore plain .mjs shared across sites
+import { styleProblems, offTopicSections } from '../lib/style-checks.mjs';
 
 const ROOT = join(import.meta.dirname, '..', '..');
 const APPLY = process.argv.includes('--apply');
@@ -73,6 +75,8 @@ async function main() {
     reasons.push(...findBrokenInternalLinks(html, liveSlugs));
     reasons.push(...findFactIssues(plain(html)));
     reasons.push(...findGenericFaqAnswers(faqs));
+    reasons.push(...styleProblems({ title: r.title, description: r.description ?? '', body: html }).map((e: string) => `style: ${e}`));
+    reasons.push(...offTopicSections({ title: r.title, body: html }));
 
     let auditLine = 'not run (earlier gate failed)';
     let audit = null;

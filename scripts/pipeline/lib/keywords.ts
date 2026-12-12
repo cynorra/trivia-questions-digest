@@ -99,8 +99,14 @@ export function hasSearchDemand(plan: KeywordPlan): boolean {
 }
 
 /** Queries handed to the writer: questions first, then the rest, capped. */
+// Autocomplete mixes in other searches that share a word with the seed ("us history" ->
+// "american history x how to watch", "check us travel history"). Asking the writer to cover those
+// produced off-topic sections, so queries built around an errand the seed is not about are dropped.
+const ERRAND_QUERY = /\b(watch|stream|streaming|rent|download|login|log in|sign in|near me|tickets|netflix|hulu|lyrics|cast|travel history|check my|check us|movie|film|imdb|reddit)\b/i;
 export function pickTargetQueries(plan: KeywordPlan, max = 10): string[] {
-  return [...new Set([...plan.questions, ...plan.queries])].slice(0, max);
+  const seed = plan.seed.toLowerCase();
+  const onTopic = (q: string) => { const m = q.match(ERRAND_QUERY); return !m || seed.includes(m[0].toLowerCase()); };
+  return [...new Set([...plan.questions, ...plan.queries])].filter(onTopic).slice(0, max);
 }
 
 /** Content words of a query that are not part of the seed itself. */
@@ -124,7 +130,9 @@ export function coveredQueries(plan: KeywordPlan, html: string, faqs: { question
 }
 
 export function findKeywordCoverageIssues(plan: KeywordPlan, html: string, faqs: { question: string }[]): string[] {
-  if (!plan.available || plan.queries.length < 4) return [];
+  // Count only on-topic queries, so a seed whose autocomplete is mostly other searches is not forced
+  // into covering them.
+  if (!plan.available || pickTargetQueries(plan, 12).length < 4) return [];
   const covered = coveredQueries(plan, html, faqs);
   if (covered.length >= MIN_COVERED_QUERIES) return [];
   return [`only ${covered.length} of the real search queries are answered in a heading or FAQ question (need ${MIN_COVERED_QUERIES}) — rewrite headings / FAQ questions so they carry the wording searchers actually use, e.g. ${pickTargetQueries(plan, 6).map((q) => `"${q}"`).join(', ')}`];

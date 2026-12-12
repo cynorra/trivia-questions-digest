@@ -28,13 +28,15 @@ const stems = (s) => String(s).toLowerCase().split(/[^a-z0-9]+/).filter((w) => w
  * @param {object} fm frontmatter (title, description)
  * @param {string} body markdown body
  * @param {string} [slug] file name without .md; enables the slug/title check
- * @param {{latex?: "forbid"|"allow", brands?: boolean}} [opts] per-site switches: a site that renders KaTeX sets latex "allow";
- *   a site whose subject is products or legal cases sets brands false
+ * @param {{latex?: "forbid"|"allow", brands?: boolean, trustedHosts?: string[]}} [opts] per-site switches: a site that renders KaTeX
+ *   sets latex "allow"; a site whose subject is products or legal cases sets brands false; trustedHosts lists the domains
+ *   (suffix match, *.gov always allowed) an external link may point to
  * @returns {string[]} problems
  */
 export function evidenceProblems(fm, body, slug = "", opts = {}) {
-  const { latex = "forbid", brands = true } = opts;
-  const out = [];
+  const { latex = "forbid", brands = true, trustedHosts = null } = opts;
+  const out = [...tableProblems(body)];
+  if (trustedHosts) out.push(...untrustedLinks(body, trustedHosts));
   const parts = body.split(SOURCES_HEAD);
   const main = parts[0];
   const sources = parts.slice(1).join("\n");
@@ -85,6 +87,55 @@ export async function brokenSources(body, fetchImpl = globalThis.fetch) {
       clearTimeout(timer);
       if (r.status === 404 || r.status === 410) out.push(`source link is dead (${r.status}): ${u}`);
     } catch { /* offline, blocked or slow: not a verdict */ }
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Added 2026-12-12 after a live review found generated guides linking to invented look-alike domains
+// (rockstarfunds.com, rockstarpresents.com, rockstarhq.com) and a table whose cells were written as <div> instead of <td>.
+// ---------------------------------------------------------------------------------------------------------------
+
+/** Host of every external link in the body (markdown links and href attributes). */
+export function linkHosts(body) {
+  const urls = [...body.matchAll(/\]\((https?:\/\/[^)\s]+)\)|href="(https?:\/\/[^"]+)"/g)].map((m) => m[1] || m[2]);
+  return urls.map((u) => { try { return [u, new URL(u).hostname.toLowerCase().replace(/^www\./, "")]; } catch { return [u, ""]; } });
+}
+
+/** Links whose domain is not on the site's list of trusted publishers. Government sites (.gov) are always allowed. */
+export function untrustedLinks(body, trustedHosts) {
+  const ok = (h) => h.endsWith(".gov") || trustedHosts.some((t) => h === t || h.endsWith("." + t));
+  return linkHosts(body).filter(([, h]) => !ok(h)).map(([u]) => `link to a domain that is not on the trusted list (invented or unreliable source?): ${u}`);
+}
+
+/** HTML tables whose rows are malformed: cells written as <div>, or rows with a different cell count than the header. */
+export function tableProblems(body) {
+  const out = [];
+  for (const t of body.match(/<table[\s\S]*?<\/table>/g) || []) {
+    if (/<tr>[\s\S]*?<div>[\s\S]*?<\/td>/.test(t) || /<\/td>\s*<div>/.test(t)) { out.push("HTML table has cells written as <div> instead of <td>"); continue; }
+    const head = (t.match(/<th\b/g) || []).length;
+    for (const row of t.match(/<tr>[\s\S]*?<\/tr>/g) || []) {
+      const cells = (row.match(/<td\b/g) || []).length;
+      if (cells && head && cells !== head) { out.push(`HTML table row has ${cells} cells but the header has ${head}`); break; }
+    }
+  }
+  return out;
+}
+
+/** Every external link (body and Sources) whose domain does not resolve, or that answers 404/410. */
+export async function deadLinks(body, fetchImpl = globalThis.fetch) {
+  const out = [];
+  for (const [u] of linkHosts(body)) {
+    try {
+      const ctl = new AbortController();
+      const timer = setTimeout(() => ctl.abort(), 12000);
+      const r = await fetchImpl(u, { method: "GET", redirect: "follow", signal: ctl.signal, headers: { "user-agent": "Mozilla/5.0" } });
+      clearTimeout(timer);
+      if (r.status === 404 || r.status === 410) out.push(`link is dead (${r.status}): ${u}`);
+    } catch (e) {
+      const code = e?.cause?.code || e?.code || "";
+      if (code === "ENOTFOUND") out.push(`link domain does not exist: ${u}`);
+    }
   }
   return out;
 }

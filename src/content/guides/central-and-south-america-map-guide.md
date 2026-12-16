@@ -54,6 +54,12 @@ The [North and South America map quiz](/americas-map-quiz/) has filters for Nort
 
 Which Central American country has no Pacific coast? Belize. Which South American country has coasts on both the Pacific and the Caribbean? Colombia. Which two countries on the continent do not touch Brazil? Chile and Ecuador. Which country shares Hispaniola with the Dominican Republic? Haiti. If any of these made you hesitate, walk that stretch of the route again before playing the full map.
 
+## The Guianas and the Caribbean island chain
+
+Two small clusters trip up almost every first-time player on the Americas map: the three Guianas on South America's northeast shoulder and the Lesser Antilles curving down from Puerto Rico toward Venezuela. Along the northeast coast, read left to right from Venezuela as **Guyana, Suriname, and French Guiana**—remembering that French Guiana is an overseas department of France rather than an independent UN member state, which is why South America counts twelve sovereign countries instead of thirteen.
+
+In the Caribbean, anchor yourself on the four large Greater Antilles islands first (**Cuba, Jamaica, Hispaniola, and Puerto Rico**), then learn the southern anchors (**Trinidad and Tobago** just off Venezuela, and **Barbados** slightly east of the main arc). Breaking the islands into those two landmarks turns a scattered cluster of dots into a repeatable visual sequence.
+
 ## Sources
 
 - [United Nations: member states](https://www.un.org/en/about-us/member-states), United Nations. The list of member states that the country counts follow.

@@ -59,6 +59,12 @@ Move to countries one continent at a time: the [Africa](/africa-map-quiz/), [Asi
 
 A last check before a quiz: say the seven continents from largest to smallest, then the five oceans the same way (Pacific, Atlantic, Indian, Southern, Arctic).
 
+## Borderlines that show up in tiebreakers
+
+Geography quizzes love the handful of places where two continents meet. Europe and Asia sit on one continuous landmass (Eurasia); the conventional boundary runs along the Ural Mountains, the Ural River, the Caspian Sea, the Caucasus Mountains, and the Turkish Straits—leaving countries such as Russia and Turkey transcontinental. Africa and Asia meet at the narrow Isthmus of Suez in Egypt, where the Sinai Peninsula lies on the Asian side.
+
+In the ocean count, the **Southern Ocean** is the newest formal name on school maps: the U.S. Board on Geographic Names and NOAA recognize the waters encircling Antarctica south of 60° S latitude as the fifth ocean, which is why older atlases still list only four.
+
 ## Sources
 
 - [How many oceans are there?](https://oceanservice.noaa.gov/facts/howmanyoceans.html), NOAA National Ocean Service. Why the world ocean is divided into named oceans.

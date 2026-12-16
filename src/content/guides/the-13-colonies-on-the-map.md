@@ -80,6 +80,10 @@ Different books give slightly different years for some colonies, depending on wh
 
 People often put Delaware in New England and Maryland in the Middle group. In the usual classroom grouping, Delaware belongs to the Middle colonies and Maryland to the Southern colonies, even though they are next-door neighbors. If your class or textbook groups them differently, follow it, and note that the total is still thirteen.
 
+## Why Maine and Vermont are not on the 13-colonies map
+
+Looking at a modern East Coast map, two New England states often confuse students who try to count thirteen colonies from north to south: **Maine** and **Vermont**. Neither was one of the original thirteen. Throughout the colonial period, Maine was governed as a northern district of Massachusetts and did not become a separate state until 1820 under the Missouri Compromise. Vermont's territory was disputed between New York and New Hampshire, declared itself an independent republic during the Revolutionary War, and joined the Union as the 14th state in 1791. Keeping those two out of your count prevents you from accidentally reaching fifteen.
+
 ## Sources
 
 - [Thirteen Colonies](https://en.wikipedia.org/wiki/Thirteen_Colonies), Wikipedia. Names, founding dates and regions of the colonies.

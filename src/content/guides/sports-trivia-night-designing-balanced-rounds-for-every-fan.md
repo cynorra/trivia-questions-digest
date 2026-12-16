@@ -74,6 +74,12 @@ For the rest of the evening, see [how to host a trivia night](/guides/how-to-hos
 
 Sports answers are challenged more than most, usually by someone who is partly right. Read each question as a skeptic would. Does it say which competition, such as the men's or women's event? Does it say which era, since rules on points and distances have changed in several sports? Is there a second accepted answer? Write that on your sheet so you can rule at once.
 
+## Scoring and pacing a 30-minute sports block
+
+A three-round sports set works best with ten questions per round and a short five-minute tally break between rounds so teams can trade sheets or stretch. Give one point per standard question and reserve two-point bonus prompts for multi-part clues—for example, naming both the city and the year of a historic Olympic Games—rather than making every late-round question worth double and letting one die-hard fan wipe out two rounds of steady team play.
+
+When reading aloud, repeat any unfamiliar player surname or stadium name twice and spell it if teams ask, because nobody enjoys losing a point to a misheard name. Announce the tiebreaker format before Round 1 begins so every table understands how close finishes will be settled.
+
 ## Sources
 
 - [Super Bowl I](https://en.wikipedia.org/wiki/Super_Bowl_I), Wikipedia. The date and the 35-10 score.

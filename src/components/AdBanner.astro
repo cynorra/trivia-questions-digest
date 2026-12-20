@@ -1,0 +1,25 @@
+---
+// Adcash display zone 336x280. The library (aclib.js) is loaded asynchronously in Base.astro,
+// so the runBanner call is injected into this container as soon as window.aclib exists.
+// Adcash renders the ad inside the parent element of the script that calls runBanner.
+---
+<div class="mx-auto my-8 flex justify-center" style="min-height:280px;width:100%;max-width:336px" aria-label="Advertisement">
+  <div id="adcash-banner-slot" style="width:336px;max-width:100%;min-height:280px"></div>
+</div>
+<script is:inline>
+  (function () {
+    var slot = document.getElementById("adcash-banner-slot");
+    if (!slot) return;
+    var tries = 0;
+    function run() {
+      if (window.aclib && typeof window.aclib.runBanner === "function") {
+        var s = document.createElement("script");
+        s.text = "aclib.runBanner({ zoneId: '12580138' });";
+        slot.appendChild(s);
+        return;
+      }
+      if (++tries < 100) setTimeout(run, 100);
+    }
+    run();
+  })();
+</script>

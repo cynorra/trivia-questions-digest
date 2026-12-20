@@ -120,6 +120,26 @@ const allSchema = [...siteSchema, ...schema];
         })();
       </script>
     )}
+    <script is:inline>
+      // Adcash: the library and auto tag are requested only after the visitor accepted (same consent gate as AdSense).
+      (function () {
+        function load() {
+          if (document.getElementById("aclib")) return;
+          var s = document.createElement("script");
+          s.id = "aclib";
+          s.async = true;
+          s.src = "//acscdn.com/script/aclib.js";
+          s.onload = function () {
+            if (window.aclib) window.aclib.runAutoTag({ zoneId: "lrnjn7rgbk" });
+          };
+          document.head.appendChild(s);
+        }
+        var ok = false;
+        try { ok = localStorage.getItem("triviaquestionsdigest_consent_accepted") === "true"; } catch (e) {}
+        if (ok) load();
+        window.addEventListener("triviaquestionsdigest:consent", function (e) { if (e.detail === "accepted") load(); });
+      })();
+    </script>
   </head>
   <body class="min-h-screen flex flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 bg-card px-3 py-2 rounded-md border">Skip to content</a>

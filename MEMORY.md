@@ -15,6 +15,10 @@
 3. **Text updated:** cookie banner and `/privacy/#cookies` now only mention Adcash. `ads.txt` and `adsensePublisherId` in `src/site.config.js` were left untouched (harmless). Cookie banner no longer gates any script.
 4. **Notes:** Adcash reviews each site before ads go live (zones may be blank until approved; thin/duplicate content is a rejection reason). Loading ad scripts without consent is a legal risk for EU/EEA/UK/CH visitors (owner informed and accepted). Commits: f97ca98 (Adcash ungated), cfa5f10, 26e6753 (AdSense removed).
 5. **Supersedes** the 2026-12-20 GSC plan item "postpone AdSense application": there is no AdSense application for this site anymore; the indexing plan (deepen thin guides, request indexing, external links) still applies.
+6. **Extra Adcash zones added (same day):**
+   - Video slider zone `12580146`: `aclib.runVideoSlider` called next to `runAutoTag` in the head loader in `Base.astro` (AutoTag also rotates a video slider, so overlap is possible). Commit 3695baf.
+   - Display banner 336x280 zone `12580138` (above footer) and 300x100 zone `12580150` (below header), both on every page via `src/components/AdBanner.astro` (props: zoneId, width, height, id). `aclib.js` loads async, so the component injects the `runBanner` script into its slot once `window.aclib` exists (polls up to 10 s); Adcash renders into the parent element of the calling script. Slots reserve their height to avoid layout shift. Commits adadb19, 3526dec.
+   - Ad load is heavy now (2 banners + video slider + AutoTag formats); watch page speed and indexing. Add new zones only after checking per-format earnings in the Adcash dashboard.
 
 ### 2026-12-20 — GSC Indexing Diagnosis (no code changes)
 1. **GSC (sc-domain) state:** 17 indexed, 119 not indexed. Reasons: 73 "Crawled - currently not indexed", 24 "Discovered - currently not indexed", 15 redirect, 6 duplicate (Google chose other canonical), 1 404. Hub pages (`/trivia/`, `/daily-trivia/`, `/map-quizzes/`, `/fun-facts/`) and guides are in the crawled-not-indexed group. First indexing was 2026-11-04 (new domain).

@@ -9,6 +9,12 @@
 
 ## Change Log
 
+### 2026-12-20 — IndexNow batch + Bing Webmaster findings
+1. **IndexNow sent for all live sites** (Bing/Yandex/Seznam/Naver) from the live sitemaps. For this site: `api.indexnow.org` and `bing.com/indexnow` answered 403 (UserForbiddedToAccessSite) although the key file `/indexnow-key.txt` is live and correct, but Bing Webmaster's IndexNow page still showed all 105 URLs as submitted "today 18:23" (source Self). Yandex, Naver, Seznam accepted (200). Cause of the 403 unknown; no action needed. Site is verified in Bing (imported from GSC).
+2. **Bing performance:** 218 impressions / 3 clicks since 2026-11-04 (daily 4-17 impressions since ~11-20). Queries are long-tail with 1-10 impressions each at avg position 4-10 (e.g. midwest 12 states quiz 10 imp pos 6.5, southern states map quiz 5, 13 colonies variants, blank/empty world map, family game night trivia, trivia tie-breaker/scoring). Low impressions = tiny query volume + Bing's small share + new domain; not a ranking or technical problem.
+3. **Titles/descriptions of the matching pages are already keyword-aligned** (midwest, southern, 13 colonies, americas, world map, hard geography, family trivia, trivia rules/scoring), so rewriting them is low value. Real levers: more depth on guides, external links, and Google indexing (GSC request indexing ~10/day, priority list in the 2026-12-20 GSC entry).
+4. **Manual submit notes:** GSC URL Inspection -> Request indexing (~10 URLs/day); Bing Webmaster -> Submit URLs (bulk) is optional since IndexNow already works. Full URL list: sitemap-0.xml (105 URLs). Skip legal pages (about, privacy, terms, contact).
+
 ### 2026-12-20 — Monetization switched from AdSense to Adcash
 1. **Adcash AutoTag added** in `src/layouts/Base.astro` (`aclib.js` + `aclib.runAutoTag({ zoneId: 'lrnjn7rgbk' })`), loaded on every page view, independent of the cookie banner (owner's decision: ads must load unconditionally).
 2. **AdSense script and `google-adsense-account` meta removed** from the layout. Reason: Adcash's guides say Google disallows pop-ups/pop-unders on pages running AdSense code (Adcash's claim, verify in Google policy); Adcash AutoTag rotates pop-under, interstitial, in-page push and video slider. Decision: Adcash stays, no AdSense application for this site.

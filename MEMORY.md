@@ -1,6 +1,6 @@
 # Trivia Questions Digest (`triviaquestionsdigest.com`) — Project Memory & Change Log
 
-## Editorial & AdSense Rules
+## Editorial & Content-Quality Rules (originally written for AdSense; still apply for Google indexing and Adcash review)
 - **Reject keyword-scraper hallucinations:** Never publish drafts that pull off-topic autocomplete phrases (such as gaming terms inside science trivia articles).
 - **Minimum depth on published guides:** Every published guide should stay comfortably above 700 words with accurate geography/trivia facts and zero AI slop.
 - **No quality-gate weakening:** Keep all test/audit scripts untouched.
@@ -8,6 +8,13 @@
 ---
 
 ## Change Log
+
+### 2026-12-20 — Monetization switched from AdSense to Adcash
+1. **Adcash AutoTag added** in `src/layouts/Base.astro` (`aclib.js` + `aclib.runAutoTag({ zoneId: 'lrnjn7rgbk' })`), loaded on every page view, independent of the cookie banner (owner's decision: ads must load unconditionally).
+2. **AdSense script and `google-adsense-account` meta removed** from the layout. Reason: Adcash's guides say Google disallows pop-ups/pop-unders on pages running AdSense code (Adcash's claim, verify in Google policy); Adcash AutoTag rotates pop-under, interstitial, in-page push and video slider. Decision: Adcash stays, no AdSense application for this site.
+3. **Text updated:** cookie banner and `/privacy/#cookies` now only mention Adcash. `ads.txt` and `adsensePublisherId` in `src/site.config.js` were left untouched (harmless). Cookie banner no longer gates any script.
+4. **Notes:** Adcash reviews each site before ads go live (zones may be blank until approved; thin/duplicate content is a rejection reason). Loading ad scripts without consent is a legal risk for EU/EEA/UK/CH visitors (owner informed and accepted). Commits: f97ca98 (Adcash ungated), cfa5f10, 26e6753 (AdSense removed).
+5. **Supersedes** the 2026-12-20 GSC plan item "postpone AdSense application": there is no AdSense application for this site anymore; the indexing plan (deepen thin guides, request indexing, external links) still applies.
 
 ### 2026-12-20 — GSC Indexing Diagnosis (no code changes)
 1. **GSC (sc-domain) state:** 17 indexed, 119 not indexed. Reasons: 73 "Crawled - currently not indexed", 24 "Discovered - currently not indexed", 15 redirect, 6 duplicate (Google chose other canonical), 1 404. Hub pages (`/trivia/`, `/daily-trivia/`, `/map-quizzes/`, `/fun-facts/`) and guides are in the crawled-not-indexed group. First indexing was 2026-11-04 (new domain).

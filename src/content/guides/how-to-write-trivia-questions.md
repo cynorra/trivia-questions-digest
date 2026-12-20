@@ -2,7 +2,7 @@
 title: "How to Write Good Trivia Questions (With Examples)"
 description: "How to write trivia questions people enjoy: one clear answer, tempting wrong options, fair difficulty, no trick wording, and checking every fact against a source."
 published: 2026-11-02
-updated: "2026-11-18"
+updated: "2026-12-20"
 tool: trivia-night
 ---
 
@@ -60,6 +60,51 @@ A good hard question feels fair when you hear the answer: "Of course!" A bad one
 Trivia lists are full of "facts" that are wrong, such as the Great Wall being visible from the Moon. Before a question goes in, check the answer against a primary or standard source: a government agency, a museum, an official record or a respected encyclopedia, not another trivia list. Our [common trivia myths](/guides/common-trivia-myths/) guide lists some of the worst offenders.
 
 For facts that change, add a date: "As of 2025, which planet has the most confirmed moons?" That keeps the question correct even after new discoveries. Avoid "current champion" questions altogether unless you write them the week of the quiz.
+
+## Pick the right question type
+
+The format changes what the question can fairly ask:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Type</th><th>Best for</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Multiple choice</td><td>Mixed-skill groups and large rooms</td><td>Weak decoys make it a guessing game</td></tr>
+<tr><td>Open answer</td><td>Pub quizzes and strong players</td><td>Spelling and alternate names</td></tr>
+<tr><td>True or false</td><td>Warm-up and myth-busting rounds</td><td>Half the room guesses right, so keep them tricky but fair</td></tr>
+<tr><td>Closest number</td><td>Tiebreakers and dates</td><td>Needs a clear rule for who wins a tie</td></tr>
+<tr><td>Ordering</td><td>Timelines and rankings</td><td>Items must have an unambiguous order</td></tr>
+</tbody>
+</table></div>
+
+## Decide what counts as correct before the quiz
+
+Open-answer questions fail at the scoring table, not the writing desk. Before the round, write down every accepted form of each answer. For "Which river runs through Baghdad?" accept "Tigris" and "the Tigris", and decide in advance whether a clear misspelling still scores. For country names, decide whether "USA", "US" and "United States" are all fine. A short accepted-answers line under each question stops arguments and makes marking fast. Our [trivia night rules and scoring](/guides/trivia-night-rules-and-scoring/) guide covers how to announce these rules to the room.
+
+## Write numbers and dates carefully
+
+A number answer needs a clear unit and a clear moment. "How tall is Mount Everest?" has no single answer unless you say which survey and which unit; the 2020 joint survey by Nepal and China gave 8,849 meters. Better versions ask "Which is the highest mountain above sea level?" or use a closest-number format with a stated rule. For dates, ask for the year of one clear event, not "when did the war end", which could mean an armistice, a treaty or a surrender.
+
+## A five-point check before a question goes in
+
+1. **Can a smart person give a different correct answer?** If yes, add the measure or the date.
+2. **Does the answer survive a quick search?** If two good sources disagree, rewrite or drop it.
+3. **Is it readable aloud in one breath?** If not, cut it.
+4. **Would a good player enjoy getting it right?** If it only rewards luck, replace it.
+5. **Is there a one-line explanation?** If you cannot write one, you may not understand the fact well enough to ask it.
+
+## Common mistakes, fixed
+
+<div class="table-wrap"><table>
+<thead><tr><th>Mistake</th><th>Example</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><td>Two right answers</td><td>"What is the largest desert?"</td><td>Say "hot desert" for the Sahara, or ask for Antarctica as the largest overall</td></tr>
+<tr><td>Outdated fact</td><td>"How many planets are there?"</td><td>Say "since 2006, when Pluto was reclassified, how many planets are there?"</td></tr>
+<tr><td>Trick wording</td><td>"How many animals of each kind did Moses take on the ark?"</td><td>Ask the real question about Noah instead of hiding a wrong name</td></tr>
+<tr><td>Obscure for its own sake</td><td>The middle name of a minor official</td><td>Ask about something a curious person could reason toward</td></tr>
+</tbody>
+</table></div>
+
+If you want ready-made rounds to compare your own questions against, the [trivia round ideas](/guides/trivia-round-ideas/) guide shows how finished rounds are put together.
 
 ## Add a one-line explanation
 

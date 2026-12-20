@@ -3,7 +3,7 @@ title: "How to Get Better at Trivia: 9 Habits of Strong Players"
 description: "How to get better at trivia and pub quizzes: build anchor facts, learn the common categories, practice daily, play as a team and use multiple-choice logic."
 published: 2026-11-06
 tool: trivia-night
-updated: 2026-12-09
+updated: "2026-12-20"
 ---
 
 Strong trivia players aren't walking encyclopedias. The same topics come up again and again (presidents, planets, capitals, famous films, Bible stories, sports firsts), so you don't need to know everything, just the things quizzes tend to ask and a way to reason when you're not sure. Ten minutes a day, such as one daily quiz, adds up quickly. Here is a weekly plan first, then the nine habits behind it, grouped into knowing, practicing and playing.
@@ -52,6 +52,33 @@ For random practice, use the [random trivia question generator](/random-trivia-q
 **Keep up with a few areas.** Pop culture and sports change fastest. You don't need to follow everything, but skimming the year's big films, the Super Bowl result and the Oscar winners covers most "recent" questions.
 
 **Build a balanced team.** At a pub quiz, the best team isn't four history buffs. It's a mix: someone for sports, someone for music and film, someone for science, someone for history. Talk through each question briefly and trust the person who knows the area. In most pub quizzes there's no penalty for a wrong answer, so always answer.
+
+## Use spaced repetition for the facts that won't stick
+
+Reading a fact once and moving on loses most of it within days. A simple box system fixes that without any app. Write each missed fact on a card or a line, and keep three boxes. New and missed cards go in box one and are reviewed every day. A card you answer correctly moves to box two, reviewed every third day, and then to box three, reviewed weekly. Any wrong answer sends the card back to box one. After a month the cards you still see every day are exactly the weak spots, and the rest are close to permanent.
+
+## Memory tricks that earn their place
+
+Mnemonics are worth it for lists that quizzes ask in order or ask you to complete:
+
+- **The Great Lakes:** HOMES gives Huron, Ontario, Michigan, Erie and Superior.
+- **The rainbow:** Roy G. Biv gives red, orange, yellow, green, blue, indigo, violet.
+- **The planets:** "My Very Educated Mother Just Served Us Nachos" gives Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Pluto was reclassified as a dwarf planet in 2006, so modern versions end at eight.
+
+For capitals, pair the surprising ones with a one-line reason. Canberra, Ottawa, Brasília and Wellington are all answers where the biggest city is the wrong guess, and each has a short story about why a smaller or newer city was chosen. The reason is what makes the answer stick.
+
+## Learn the patterns in how questions are asked
+
+Quiz writers reuse a handful of shapes, and recognizing them saves time:
+
+- **"Which is the largest or smallest...":** check the measure. Russia is the largest country by area and Vatican City the smallest. Mount Everest is the highest mountain above sea level, but Mauna Kea is taller measured from its base on the ocean floor.
+- **"Which was the first...":** first in time, not first in fame. The answer is often a lesser-known pioneer.
+- **"Which is the only...":** an "only" question usually has a famous near-miss as a decoy, such as the Sahara and Antarctica when the question is about deserts. Antarctica is the largest desert of all, and the Sahara is the largest hot desert.
+- **"In which year...":** anchor to a decade first, then narrow down with the events you know on either side.
+
+## Handle the pressure at a live quiz
+
+Under a timer, the instinct is to blurt the first answer. A better routine is to read the question twice, decide which category it belongs to, and only then answer. Write the answer down before the team debates it, so a half-remembered right answer is not talked out of existence. If two teammates disagree, ask each for the reason; the one who can attach a reason to the answer is usually right. When a question stumps everyone, move on immediately and come back at the end rather than letting one question eat the time for three.
 
 ## Keep a miss list
 

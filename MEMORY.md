@@ -9,6 +9,10 @@
 
 ## Change Log
 
+### 2026-12-20 — Guide deepening, batch 1 (2 guides)
+- `how-to-get-better-at-trivia` (754 -> ~1,250 words: spaced repetition boxes, mnemonics, question patterns, live-quiz pressure) and `how-to-write-trivia-questions` (754 -> ~1,230 words: question types table, accepted answers, numbers/dates, 5-point check, common mistakes table). Pushed with `node scripts/push-guides.mjs <slug> <slug>`, committed ffc819f, deploy succeeded, live content verified, IndexNow sent. These two used today's 2-per-day publishing quota.
+- **Next in queue (2 per day max):** trivia-round-ideas, bible-trivia-questions-for-small-groups, movie-trivia-night-building-a-round-around-famous-lines, spooky-party-game-blueprint-halloween-trivia-misconceptions, flag-colors-and-symbols, world-capitals-people-get-wrong, books-of-the-bible-in-order, asian-countries-by-region. Workflow: edit md, `npm test`, `node scripts/check-links.mjs`, `push-guides <slug>`, commit+push, IndexNow.
+
 ### 2026-12-20 — IndexNow batch + Bing Webmaster findings
 1. **IndexNow sent for all live sites** (Bing/Yandex/Seznam/Naver) from the live sitemaps. For this site: `api.indexnow.org` and `bing.com/indexnow` answered 403 (UserForbiddedToAccessSite) although the key file `/indexnow-key.txt` is live and correct, but Bing Webmaster's IndexNow page still showed all 105 URLs as submitted "today 18:23" (source Self). Yandex, Naver, Seznam accepted (200). Cause of the 403 unknown; no action needed. Site is verified in Bing (imported from GSC).
 2. **Bing performance:** 218 impressions / 3 clicks since 2026-11-04 (daily 4-17 impressions since ~11-20). Queries are long-tail with 1-10 impressions each at avg position 4-10 (e.g. midwest 12 states quiz 10 imp pos 6.5, southern states map quiz 5, 13 colonies variants, blank/empty world map, family game night trivia, trivia tie-breaker/scoring). Low impressions = tiny query volume + Bing's small share + new domain; not a ranking or technical problem.

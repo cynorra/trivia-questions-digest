@@ -1,25 +1,34 @@
 ---
-// Adcash display zone 336x280. The library (aclib.js) is loaded asynchronously in Base.astro,
+// Adcash display zone. The library (aclib.js) is loaded asynchronously in Base.astro,
 // so the runBanner call is injected into this container as soon as window.aclib exists.
 // Adcash renders the ad inside the parent element of the script that calls runBanner.
+interface Props {
+  zoneId: string;
+  width: number;
+  height: number;
+  id: string;
+}
+const { zoneId, width, height, id } = Astro.props;
 ---
-<div class="mx-auto my-8 flex justify-center" style="min-height:280px;width:100%;max-width:336px" aria-label="Advertisement">
-  <div id="adcash-banner-slot" style="width:336px;max-width:100%;min-height:280px"></div>
+<div class="mx-auto my-6 flex justify-center" style={`min-height:${height}px;width:100%;max-width:${width}px`} aria-label="Advertisement">
+  <div id={id} data-zone={zoneId} style={`width:${width}px;max-width:100%;min-height:${height}px`}></div>
 </div>
 <script is:inline>
   (function () {
-    var slot = document.getElementById("adcash-banner-slot");
-    if (!slot) return;
-    var tries = 0;
-    function run() {
-      if (window.aclib && typeof window.aclib.runBanner === "function") {
-        var s = document.createElement("script");
-        s.text = "aclib.runBanner({ zoneId: '12580138' });";
-        slot.appendChild(s);
-        return;
-      }
-      if (++tries < 100) setTimeout(run, 100);
-    }
-    run();
+    var slots = document.querySelectorAll("[data-zone]");
+    Array.prototype.forEach.call(slots, function (slot) {
+      if (slot.getAttribute("data-started")) return;
+      slot.setAttribute("data-started", "1");
+      var tries = 0;
+      (function run() {
+        if (window.aclib && typeof window.aclib.runBanner === "function") {
+          var s = document.createElement("script");
+          s.text = "aclib.runBanner({ zoneId: '" + slot.getAttribute("data-zone") + "' });";
+          slot.appendChild(s);
+          return;
+        }
+        if (++tries < 100) setTimeout(run, 100);
+      })();
+    });
   })();
 </script>

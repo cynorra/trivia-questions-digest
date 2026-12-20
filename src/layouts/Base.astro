@@ -118,10 +118,11 @@ const allSchema = [...siteSchema, ...schema];
   <body class="min-h-screen flex flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 bg-card px-3 py-2 rounded-md border">Skip to content</a>
     <Header />
+    <AdBanner zoneId="12580150" width={300} height={100} id="adcash-banner-300" />
     <main id="main" class="flex-1">
       <slot />
     </main>
-    <AdBanner />
+    <AdBanner zoneId="12580138" width={336} height={280} id="adcash-banner-336" />
     <Footer />
       <CookieBanner />
   </body>

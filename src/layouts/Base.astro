@@ -101,22 +101,15 @@ const allSchema = [...siteSchema, ...schema];
     {SITE.adsensePublisherId && <meta name="google-adsense-account" content={SITE.adsensePublisherId} />}
     {SITE.adsensePublisherId && (
       <script is:inline define:vars={{ client: SITE.adsensePublisherId }}>
-        // The ad script is requested only after the visitor accepted (localStorage "triviaquestionsdigest_consent_accepted" === "true").
-        // Without consent, or after "Reject", it is never requested.
+        // The ad script is loaded on every page view, independent of the cookie consent banner.
         (function () {
-          function load() {
-            if (document.getElementById("adsense-js")) return;
-            var s = document.createElement("script");
-            s.id = "adsense-js";
-            s.async = true;
-            s.crossOrigin = "anonymous";
-            s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + client;
-            document.head.appendChild(s);
-          }
-          var ok = false;
-          try { ok = localStorage.getItem("triviaquestionsdigest_consent_accepted") === "true"; } catch (e) {}
-          if (ok) load();
-          window.addEventListener("triviaquestionsdigest:consent", function (e) { if (e.detail === "accepted") load(); });
+          if (document.getElementById("adsense-js")) return;
+          var s = document.createElement("script");
+          s.id = "adsense-js";
+          s.async = true;
+          s.crossOrigin = "anonymous";
+          s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + client;
+          document.head.appendChild(s);
         })();
       </script>
     )}

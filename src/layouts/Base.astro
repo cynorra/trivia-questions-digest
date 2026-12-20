@@ -107,7 +107,9 @@ const allSchema = [...siteSchema, ...schema];
         s.async = true;
         s.src = "//acscdn.com/script/aclib.js";
         s.onload = function () {
-          if (window.aclib) window.aclib.runAutoTag({ zoneId: "lrnjn7rgbk" });
+          if (!window.aclib) return;
+          window.aclib.runAutoTag({ zoneId: "lrnjn7rgbk" });
+          window.aclib.runVideoSlider({ zoneId: "12580146" });
         };
         document.head.appendChild(s);
       })();

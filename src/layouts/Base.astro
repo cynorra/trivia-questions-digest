@@ -98,21 +98,6 @@ const allSchema = [...siteSchema, ...schema];
 
     {allSchema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 
-    {SITE.adsensePublisherId && <meta name="google-adsense-account" content={SITE.adsensePublisherId} />}
-    {SITE.adsensePublisherId && (
-      <script is:inline define:vars={{ client: SITE.adsensePublisherId }}>
-        // The ad script is loaded on every page view, independent of the cookie consent banner.
-        (function () {
-          if (document.getElementById("adsense-js")) return;
-          var s = document.createElement("script");
-          s.id = "adsense-js";
-          s.async = true;
-          s.crossOrigin = "anonymous";
-          s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + client;
-          document.head.appendChild(s);
-        })();
-      </script>
-    )}
     <script is:inline>
       // Adcash: loaded on every page view, independent of the cookie consent banner.
       (function () {

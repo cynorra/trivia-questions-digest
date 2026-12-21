@@ -1,9 +1,9 @@
 ---
 title: "Thanksgiving Trivia at the Dinner Table: A Family Format"
 description: "Host a between-courses thanksgiving trivia game at your dinner table with historical sources from 1621, verified answers, and 4 custom quiz rounds."
-published: 2026-12-16
+published: 2026-12-23
 tool: holidays
-draft: true
+draft: false
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> A dinner table thanksgiving trivia game can be run in 4 rounds of 5 questions each across 15-minute course breaks for 2 to 25 players. Using historical primary sources, such as Edward Winslow's 1621 letter, ensures every answer—from Lincoln's 1863 national proclamation to Roosevelt's 1939 date change—is backed by verified facts.</p></div>

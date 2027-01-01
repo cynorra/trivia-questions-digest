@@ -1,9 +1,9 @@
 ---
 title: "NFL Trivia Night Guide: Questions and Host Notes"
 description: "Run a clean NFL trivia round with 10 checked questions, host notes, scoring tips, and a halftime tiebreaker for football fans and casual viewers."
-published: 2026-12-31
+published: 2027-01-02
 tool: trivia-night
-draft: true
+draft: false
 ---
 
 <div class="key-takeaway"><p><strong>Quick answer:</strong> An NFL trivia round combines classic league history, stadium facts, and clear rules to engage both lifelong fans and casual viewers. This guide provides 10 verified questions worth 1 point each, along with a closest-guess numerical tiebreaker for tied teams.</p></div>
